@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Learning v2 · Review</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+</helmet>
+<div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
+  <div style="padding:18px 20px 0;display:flex;align-items:center;gap:10px">
+    <a href="L2Route.dc.html" aria-label="سد المراجعة" style="width:40px;height:40px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <div style="flex:1;display:flex;gap:4px" aria-label="بطاقة 3 من 5"><span style="flex:1;height:6px;border-radius:3px;background:#03473F"></span><span style="flex:1;height:6px;border-radius:3px;background:#03473F"></span><span style="flex:1;height:6px;border-radius:3px;background:#CAED4F"></span><span style="flex:1;height:6px;border-radius:3px;background:#DCDCD3"></span><span style="flex:1;height:6px;border-radius:3px;background:#DCDCD3"></span></div>
+    <span style="background:#171716;color:#CAED4F;font-size:12px;font-weight:600;border-radius:9px;padding:6px 10px;flex:none">مراجعة</span>
+  </div>
+  <div style="padding:10px 20px 0;font-size:13px;color:#4F5652">بطاقة 3 من 5 · قواعد قريب تنساهم</div>
+  <div style="margin:12px 20px 0;background:#fff;border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 24px rgba(3,71,63,.08)">
+    <div style="display:flex;align-items:center;gap:10px">
+      <span style="width:44px;height:44px;border-radius:12px;background:#EAF3EE;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 44 44"><rect x="0" y="16" width="44" height="12" fill="#3A3F3C"/><rect x="16" y="0" width="12" height="44" fill="#3A3F3C"/><rect x="31" y="18" width="10" height="7" rx="2" fill="#fff"/><rect x="18" y="31" width="7" height="10" rx="2" fill="#CAED4F"/></svg></span>
+      <span style="flex:1"><span style="display:block;font-size:12px;color:#4F5652">قواعد السير · القاعدة 25</span><span style="display:block;font-size:16px;font-weight:600">الأسبقية لليمن</span></span>
+      <button onClick="{{toggleAudio}}" aria-label="{{audioLabel}}" style="{{audioBtn}}"><sc-if value="{{notPlaying}}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></sc-if><sc-if value="{{playing}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#CAED4F"><rect x="4" y="9" width="3" height="6" rx="1.5"/><rect x="10.5" y="5" width="3" height="14" rx="1.5"/><rect x="17" y="8" width="3" height="8" rx="1.5"/></svg></sc-if></button>
+    </div>
+    <p style="margin:0;font-size:20px;font-weight:600;line-height:1.5">ملتقى بلا إشارات: شكون يدوز اللول؟</p>
+    <sc-if value="{{front}}" hint-placeholder-val="{{ true }}">
+      <div style="font-size:13px;color:#4F5652">جاوب فراسك قبل ما تقلب البطاقة.</div>
+    </sc-if>
+    <sc-if value="{{flipped}}" hint-placeholder-val="{{ false }}">
+      <div style="background:#EAF3EE;color:#03473F;border-radius:14px;padding:10px 12px;font-size:17px;font-weight:700">اللي جاي من ليمنك</div>
+      <div style="position:relative;height:150px;border-radius:16px;overflow:hidden">
+        <svg aria-hidden="true" width="310" height="150" viewBox="0 0 310 150" style="position:absolute;inset:0">
+      <rect width="310" height="150" fill="#DDE8D4"/>
+      <rect x="0" y="39.0" width="310" height="72" fill="#3A3F3C"/><rect x="119.0" y="0" width="72" height="150" fill="#3A3F3C"/>
+      <path d="M0 75.0 H111.0 M199.0 75.0 H310 M155.0 0 V31.0 M155.0 119.0 V150" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/>
+      <path d="M280 48 H205" stroke="#CAED4F" stroke-width="4" stroke-linecap="round" marker-end="url(#ahr)"/><defs><marker id="ahr" orient="auto" markerWidth="6" markerHeight="6" refX="3" refY="3"><path d="M0 0L6 3L0 6z" fill="#CAED4F"/></marker></defs>
+    </svg>
+        <div style="position:absolute;left:158px;top:108px;width:26px;height:42px;border-radius:8px;background:#CAED4F;box-shadow:0 2px 0 rgba(0,0,0,.25)"><div style="position:absolute;left:4px;right:4px;top:8px;height:9px;border-radius:3px;background:#9CC3D5"></div></div>
+        <div style="position:absolute;left:228px;top:35px;width:42px;height:26px;border-radius:8px;background:#fff;box-shadow:0 2px 0 rgba(0,0,0,.25)"><div style="position:absolute;top:4px;bottom:4px;left:8px;width:9px;border-radius:3px;background:#9CC3D5"></div></div>
+        <span style="position:absolute;top:8px;right:10px;background:#CAED4F;color:#171716;font-size:12px;font-weight:700;border-radius:8px;padding:4px 8px">يدوز اللول</span>
+      </div>
+    </sc-if>
+    <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:#4F5652">
+      <span>قوة الذاكرة</span>
+      <span style="flex:1;display:flex;gap:3px"><span style="{{seg0}}"></span><span style="{{seg1}}"></span><span style="{{seg2}}"></span></span>
+      <span>{{strengthText}}</span>
+    </div>
+  </div>
+  <div style="flex:1;padding:12px 20px 18px;display:flex;flex-direction:column;gap:10px">
+    <sc-if value="{{fb}}" hint-placeholder-val="{{ false }}">
+      <div style="{{fbStyle}}">{{fbText}}</div>
+    </sc-if>
+    <div style="margin-top:auto;display:flex;flex-direction:column;gap:10px">
+      <sc-if value="{{front}}" hint-placeholder-val="{{ true }}">
+        <button onClick="{{flip}}" style="width:100%;height:58px;border-radius:18px;border:0;background:#03473F;color:#fff;font-size:18px;font-weight:600;font-family:inherit">وريني الجواب</button>
+      </sc-if>
+      <sc-if value="{{rating}}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+          <button onClick="{{forgot}}" style="height:58px;border-radius:18px;border:0;background:#FBE4DF;color:#B8321F;font-size:17px;font-weight:700;font-family:inherit">نسيتها</button>
+          <button onClick="{{knew}}" style="height:58px;border-radius:18px;border:0;background:#EAF3EE;color:#03473F;font-size:17px;font-weight:700;font-family:inherit;box-shadow:inset 0 0 0 2px #2FB36B">عرفتها</button>
+        </div>
+      </sc-if>
+      <sc-if value="{{rated}}" hint-placeholder-val="{{ false }}">
+        <a href="L2Review.dc.html" style="height:58px;border-radius:18px;background:#03473F;color:#fff;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none">البطاقة الجاية</a>
+      </sc-if>
+      <a href="L2Route.dc.html" style="align-self:center;font-size:14px;color:#4F5652;text-decoration:none;padding:4px">سالي المراجعة</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const OPT = (n, label, on, state) => {
+  const base = 'width:100%;min-height:54px;box-sizing:border-box;border-radius:16px;padding:10px 12px;display:flex;align-items:center;gap:12px;font-size:16px;font-family:inherit;text-align:right;';
+  const look = state === 'right' ? 'background:#EAF3EE;border:2px solid #2FB36B;color:#03473F'
+    : state === 'wrong' ? 'background:#FBE4DF;border:2px solid #B8321F;color:#7A1E10'
+    : on ? 'background:#fff;border:2px solid #03473F;color:#171716' : 'background:#fff;border:2px solid transparent;color:#171716';
+  const badge = 'width:30px;height:30px;border-radius:9px;flex:none;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;' + (state === 'right' ? 'background:#2FB36B;color:#fff' : state === 'wrong' ? 'background:#B8321F;color:#fff' : on ? 'background:#03473F;color:#CAED4F' : 'background:#EAF3EE;color:#03473F');
+  return { n, label, style: base + look, badge };
+};
+const AUD = (self) => { const p = !!self.state.playing; return { playing: p, notPlaying: !p, toggleAudio: () => self.setState({ playing: !p }), audioLabel: p ? 'وقّف الصوت' : 'سمع بالدارجة', audioBtn: 'width:44px;height:44px;flex:none;border-radius:14px;border:0;display:flex;align-items:center;justify-content:center;' + (p ? 'background:#03473F' : 'background:#EAF3EE') }; };
+const BTN = (enabled) => 'width:100%;height:58px;border-radius:18px;border:0;font-size:18px;font-weight:600;font-family:inherit;display:flex;align-items:center;justify-content:center;text-decoration:none;' + (enabled ? 'background:#03473F;color:#fff' : 'background:#E1DFD6;color:#8A8F8B;pointer-events:none');
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { flipped: false, rate: null }; }
+  renderVals() {
+    const f = this.state.flipped, r = this.state.rate;
+    const str = r === 'knew' ? 2 : r === 'forgot' ? 0 : 1;
+    const col = str >= 2 ? '#03473F' : '#B8321F';
+    const seg = i => 'flex:1;height:6px;border-radius:3px;background:' + (i < str ? col : '#E1DFD6');
+    return { ...AUD(this), flipped: f, front: !f, rating: f && r === null, rated: r !== null, fb: r !== null,
+      flip: () => this.setState({ flipped: true }),
+      knew: () => this.setState({ rate: 'knew' }), forgot: () => this.setState({ rate: 'forgot' }),
+      seg0: seg(0), seg1: seg(1), seg2: seg(2), strengthText: str + ' من 3',
+      fbText: r === 'knew' ? 'مزيان! ولات أقوى. غادي ترجع من بعد سيمانة.' : 'ماشي مشكل. غادي ترجع غدا باش تثبت.',
+      fbStyle: 'border-radius:16px;padding:12px 14px;font-size:14px;line-height:1.6;' + (r === 'knew' ? 'background:#EAF3EE;color:#03473F' : 'background:#FBE4DF;color:#7A1E10') };
+  }
+}
+</script>
+</body>
+</html>

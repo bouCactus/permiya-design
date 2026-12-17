@@ -63,7 +63,7 @@ class Component extends DCLogic {
     const L = ['حيت جات بالزربة', 'حيت ماكاين حتى واحد على ليمنها', 'حيت هي الطوموبيل الكبيرة'];
     const s = this.state.sel, ok = s === 1;
     return { ...AUD(this), answered: s !== null, btn: BTN(s !== null),
-      fb: ok ? 'بالضبط. الأسبقية كتمشي من ليمن: اللي ماعندو حتى واحد على ليمنو كيدوز اللول.' : 'لا. السرعة والحجم ماكيعطيوش الأسبقية. شوف شكون على ليمن الحمرا: حتى واحد.',
+      fb: ok ? 'بالضبط. الأسبقية كتمشي من ليمن: اللي ماعندو حتى واحد على ليمنو كيدوز اللول.' : 'لا. السرعة والحجم ماكيعطيوش الأسبقية. شوف شكون على ليمن الحمرا: حتى واحد. غادي نعاودو نسولوك عليها فالمراجعة.',
       fbStyle: 'border-radius:16px;padding:12px 14px;font-size:14px;line-height:1.6;' + (ok ? 'background:#EAF3EE;color:#03473F' : 'background:#FBE4DF;color:#7A1E10'),
       opts: L.map((l, i) => ({ ...OPT(i + 1, l, s === i, s === null ? null : i === 1 ? 'right' : s === i ? 'wrong' : null), pick: () => s === null && this.setState({ sel: i }) })) };
   }

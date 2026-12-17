@@ -23,6 +23,7 @@ input{font-family:inherit}
   <div style="padding:10px 20px 0;font-size:13px;color:#4F5652">قواعد الأسبقية · المرحلة 2 من 4</div>
 
   <div style="margin:12px 20px 0;position:relative;height:260px;border-radius:22px;overflow:hidden">
+    <div style="position:absolute;top:10px;left:10px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:3px"><img src="/_blob/5d8b20c37fbb19cdf811130ba1ea2ca5" alt="نفس الملتقى فالصورة" style="width:72px;height:48px;object-fit:cover;border-radius:9px;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"><span style="font-size:10px;font-weight:600;background:#fff;color:#171716;border-radius:6px;padding:1px 5px">نفس الصورة</span></div>
     <svg aria-hidden="true" width="350" height="260" viewBox="0 0 350 260" style="position:absolute;inset:0">
       <rect width="350" height="260" fill="#DDE8D4"/>
       <rect x="0" y="94.0" width="350" height="72" fill="#3A3F3C"/><rect x="139.0" y="0" width="72" height="260" fill="#3A3F3C"/>
@@ -39,7 +40,8 @@ input{font-family:inherit}
       <div style="flex:1"><div style="font-size:13px;color:#03473F;font-weight:600">القاعدة</div><div style="font-size:22px;font-weight:700;line-height:1.45">ملتقى بلا إشارات: اللي جاي من ليمنك هو اللي يدوز اللول</div><div style="font-size:13px;color:#4F5652;margin-top:4px">{{stepText}}</div></div>
       <button onClick="{{toggleAudio}}" aria-label="{{audioLabel}}" style="{{audioBtn}}"><sc-if value="{{notPlaying}}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></sc-if><sc-if value="{{playing}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#CAED4F"><rect x="4" y="9" width="3" height="6" rx="1.5"/><rect x="10.5" y="5" width="3" height="14" rx="1.5"/><rect x="17" y="8" width="3" height="8" rx="1.5"/></svg></sc-if></button>
     </div>
-    <div style="background:#EAF3EE;color:#03473F;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:14px;line-height:1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span><b>التوقع ديالك كان صحيح:</b> الطوموبيل اللي جاية من ليمنك.</span></div>
+    <sc-if value="{{guessRight}}" hint-placeholder-val="{{ true }}"><div style="background:#EAF3EE;color:#03473F;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:14px;line-height:1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg><span><b>التوقع ديالك كان صحيح:</b> الطوموبيل اللي جاية من ليمنك.</span></div></sc-if>
+    <sc-if value="{{guessWrong}}" hint-placeholder-val="{{ false }}"><div style="background:#FBE4DF;color:#7A1E10;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.6"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B8321F" stroke-width="2.4" stroke-linecap="round" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg><span><b>توقعتي «أنا، حيت كنمشي نيشان».</b> ماشي هاكا: حتى إلى كنتي نيشان، اللي جاي من ليمنك هو اللي يدوز. هاد الغلطة كتطيح بزاف فالامتحان.</span></div></sc-if>
     <button onClick="{{toggle}}" style="border:0;background:#fff;border-radius:16px;padding:12px 14px;display:flex;align-items:center;gap:10px;font-family:inherit;font-size:14px;color:#171716;text-align:right">
       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>
       <span style="flex:1;font-weight:600">مثال من الحياة</span><span style="color:#4F5652;font-size:13px">{{exLabel}}</span>
@@ -51,7 +53,7 @@ input{font-family:inherit}
   </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"guessedRight":{"editor":"boolean","default":true},"$preview":{"width":390,"height":844}}'>
 const OPT = (n, label, on, state) => {
   const base = 'width:100%;min-height:54px;box-sizing:border-box;border-radius:16px;padding:10px 12px;display:flex;align-items:center;gap:12px;font-size:16px;font-family:inherit;text-align:right;';
   const look = state === 'right' ? 'background:#EAF3EE;border:2px solid #2FB36B;color:#03473F'
@@ -67,7 +69,7 @@ class Component extends DCLogic {
   renderVals() {
     const e = this.state.ex, st = this.state.step;
     const car = 'position:absolute;border-radius:8px;box-shadow:0 2px 0 rgba(0,0,0,.25);transition:left .6s ease, top .6s ease;';
-    return { ...AUD(this), ex: e, toggle: () => this.setState({ ex: !e }), exLabel: e ? 'خبّي' : 'وريني',
+    return { ...AUD(this), guessRight: (this.props.guessedRight ?? true), guessWrong: !(this.props.guessedRight ?? true), ex: e, toggle: () => this.setState({ ex: !e }), exLabel: e ? 'خبّي' : 'وريني',
       play: () => this.setState({ step: (st + 1) % 3 }),
       playLabel: st === 0 ? 'شوف شكون يدوز' : st === 1 ? 'دابا نتا' : 'عاود',
       stepText: st === 0 ? 'ضغط على "شوف شكون يدوز" باش تشوف الحركة.' : st === 1 ? '1. البيضا دازت حيت جات من ليمنك، ونتا وقفتي.' : '2. ملي دازت البيضا، دابا نتا كتدوز.',

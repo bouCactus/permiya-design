@@ -17,3 +17,8 @@ Earlier changes before this point exist only in the canvas history, not in git.
 - S51 lesson intro retired; its content is now the "Lesson structure" system rule. "بدا الدرس" opens S52 directly; one-time tip on S52 for new users only.
 - S08b learning flow updated; edits on S02b FuelIntro and S03 Home.
 - Added CLAUDE.md (Claude Code instructions) and save-version.sh.
+
+## v1.2 – 2026-12-17
+- Learning v2 system screens: S60 review, S61 rule card, S62–S64 checkpoint (question, passed, not yet), S65 all 6 axes, S66 first day, S67 fact-lesson sort, S68 leave lesson.
+- Fixes: S53 wrong-guess state + photo thumbnail, S54 show answer after 2 tries + exit sheet, S55 wrong → review, S56 review marker, S50 streak instead of fuel, S57 streak card, S58 → S60/S61, S59 → S62.
+- S08b learning flow updated.

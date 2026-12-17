@@ -22,3 +22,8 @@ Earlier changes before this point exist only in the canvas history, not in git.
 - Learning v2 system screens: S60 review, S61 rule card, S62–S64 checkpoint (question, passed, not yet), S65 all 6 axes, S66 first day, S67 fact-lesson sort, S68 leave lesson.
 - Fixes: S53 wrong-guess state + photo thumbnail, S54 show answer after 2 tries + exit sheet, S55 wrong → review, S56 review marker, S50 streak instead of fuel, S57 streak card, S58 → S60/S61, S59 → S62.
 - S08b learning flow updated.
+
+## v1.3 – 2026-12-17
+- Learning v2 animations on S50–S68: rising/popping options, shake on wrong answers, pulsing route ring, moving road dashes, cars driving away on S54, stamp and confetti on S57 (all switched off when the phone asks for reduced motion).
+- Walkthrough video of Learning v2 (media/, 42 s, 1080p) and its render scripts (tools/video/).
+- Ideas section, "small image" problem: ideas B, C and D removed; idea A kept as A v1 and developed into Idea A v2 – A1 turn-the-phone entry, A2 landscape full-screen tap-to-answer (tap grid that snaps to the nearest object, confirm step, result panel), A3 landscape review with arrows and rule card.

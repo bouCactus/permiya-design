@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Idea · landscape focus</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+<style>
+@keyframes pm-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pm-ping{0%{box-shadow:0 0 0 0 rgba(202,237,79,.8)}80%{box-shadow:0 0 0 16px rgba(202,237,79,0)}100%{box-shadow:0 0 0 0 rgba(202,237,79,0)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div dir="rtl" style="position:relative;width:390px;height:844px;overflow:hidden;background:#000;font-family:'Readex Pro',sans-serif">
+  <div style="position:absolute;left:-227px;top:227px;width:844px;height:390px;transform:rotate(90deg);transform-origin:center">
+    <img src="/_blob/5d8b20c37fbb19cdf811130ba1ea2ca5" alt="ملتقى، طوموبيل بيضاء جاية من اليمين" style="position:absolute;inset:0;width:844px;height:390px;object-fit:cover">
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 70%,rgba(0,0,0,.45))"></div>
+    <div style="position:absolute;top:14px;right:16px;left:16px;display:flex;align-items:center;gap:10px">
+      <a href="L2Predict.dc.html" aria-label="رجع للعرض العادي" style="width:44px;height:44px;border-radius:14px;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+      <span style="flex:1;color:#fff;font-size:20px;font-weight:600">شكون عندو الأسبقية عليك؟</span>
+      <span style="color:#171716;background:#CAED4F;font-size:13px;font-weight:600;border-radius:9px;padding:6px 10px">ضغط على الصورة</span>
+    </div>
+    <button onClick="{{pickCar}}" aria-label="الطوموبيل البيضاء" style="{{hotCar}}"></button>
+    <button onClick="{{pickBus}}" aria-label="الكار" style="{{hotBus}}"></button>
+    <button onClick="{{pickFar}}" aria-label="طوموبيل بعيدة" style="{{hotFar}}"></button>
+    <div style="position:absolute;bottom:14px;right:16px;left:16px;display:flex;align-items:flex-end;gap:10px">
+      <div style="{{fbStyle}}">{{fbText}}</div>
+      <span style="flex:1"></span>
+      <button onClick="{{pickNone}}" style="height:44px;padding:0 16px;border:0;border-radius:14px;background:rgba(255,255,255,.92);font-family:inherit;font-size:15px;font-weight:600;color:#171716">حتى واحد</button>
+      <a href="L2Rule.dc.html" style="{{nextStyle}}">كمّل</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const FB = (pick) => pick === null ? null : pick === 'car'
+  ? { text: 'صحيح: الطوموبيل البيضاء جاية من ليمنك، عندها الأسبقية.', style: 'background:#EAF3EE;color:#03473F' }
+  : { text: pick === 'none' ? 'لا، كاين شي واحد: شوف ليمنك.' : 'لا، هادي ماشي على ليمنك. شوف الجهة اليمنى.', style: 'background:#FBE4DF;color:#7A1E10' };
+const FBSTYLE = (f, extra) => f ? 'border-radius:14px;padding:10px 12px;font-size:14px;line-height:1.5;animation:pm-rise .3s ease both;' + f.style + ';' + (extra || '') : 'display:none';
+const HOT = (sel, id, x, y, w, h) => {
+  const on = sel === id, right = id === 'car';
+  const ring = on ? (right ? 'border:3px solid #2FB36B;background:rgba(47,179,107,.18)' : 'border:3px solid #B8321F;background:rgba(184,50,31,.16)') : 'border:2px dashed rgba(255,255,255,.0)';
+  return `position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;border-radius:14px;padding:0;cursor:pointer;background:none;${ring}`;
+};
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { sel: null }; }
+  renderVals() {
+    const s = this.state.sel, f = FB(s);
+    return { pickCar: () => this.setState({ sel: 'car' }), pickBus: () => this.setState({ sel: 'bus' }), pickFar: () => this.setState({ sel: 'far' }), pickNone: () => this.setState({ sel: 'none' }),
+      hotCar: HOT(s, 'car', 515, 175, 325, 140), hotBus: HOT(s, 'bus', 170, 160, 80, 90), hotFar: HOT(s, 'far', 90, 190, 70, 70),
+      fbText: f ? f.text : '', fbStyle: FBSTYLE(f, 'max-width:380px'),
+      nextStyle: 'height:44px;padding:0 22px;border-radius:14px;background:#CAED4F;color:#171716;font-size:15px;font-weight:600;display:flex;align-items:center;text-decoration:none;' + (s === 'car' ? '' : 'opacity:.35;pointer-events:none') };
+  }
+}
+</script>
+</body>
+</html>

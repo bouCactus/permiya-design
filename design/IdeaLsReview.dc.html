@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Idea A v2 · A3 landscape review</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+<style>
+@keyframes pm-rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pm-slide{from{opacity:0;transform:translateX(-30px)}to{opacity:1;transform:none}}
+@keyframes pm-ping{0%{box-shadow:0 0 0 0 rgba(202,237,79,.9)}80%{box-shadow:0 0 0 22px rgba(202,237,79,0)}100%{box-shadow:0 0 0 0 rgba(202,237,79,0)}}
+@keyframes pm-turn{0%,15%{transform:rotate(0)}45%,70%{transform:rotate(-90deg)}100%{transform:rotate(0)}}
+@keyframes pm-dash{to{stroke-dashoffset:-30}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div dir="rtl" style="position:relative;width:844px;height:390px;overflow:hidden;background:#000;font-family:'Readex Pro',sans-serif;color:#fff">
+  <img src="/_blob/5d8b20c37fbb19cdf811130ba1ea2ca5" alt="ملتقى" style="position:absolute;inset:0;width:844px;height:390px;object-fit:cover">
+  <div style="position:absolute;inset:0;background:rgba(0,0,0,.35)"></div>
+  <svg aria-hidden="true" width="844" height="390" viewBox="0 0 844 390" style="position:absolute;inset:0">
+    <defs><marker id="ah" orient="auto" markerWidth="8" markerHeight="8" refX="4" refY="4"><path d="M0 0L8 4L0 8z" fill="#CAED4F"/></marker>
+          <marker id="ahw" orient="auto" markerWidth="8" markerHeight="8" refX="4" refY="4"><path d="M0 0L8 4L0 8z" fill="#fff"/></marker></defs>
+    <sc-if value="{{showPaths}}" hint-placeholder-val="{{ true }}">
+      <path d="M680 250 C 600 250, 520 250, 440 246" fill="none" stroke="#CAED4F" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 10" marker-end="url(#ah)" style="animation:pm-dash 1s linear infinite"/>
+      <path d="M422 385 L 422 270" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 10" marker-end="url(#ahw)" style="animation:pm-dash 1s linear infinite"/>
+    </sc-if>
+  </svg>
+  <span style="position:absolute;left:515px;top:176px;width:325px;height:136px;border-radius:16px;border:3px solid #2FB36B;box-shadow:0 0 0 999px rgba(0,0,0,.25)"></span>
+  <span style="position:absolute;left:560px;top:140px;background:#2FB36B;color:#fff;font-size:13px;font-weight:700;border-radius:9px;padding:5px 10px">1 · عندها الأسبقية</span>
+  <span style="position:absolute;left:380px;top:330px;background:#fff;color:#171716;font-size:13px;font-weight:700;border-radius:9px;padding:5px 10px">2 · نتا كتسنى</span>
+  <div style="position:absolute;top:12px;right:44px;left:44px;display:flex;align-items:center;gap:10px">
+    <a href="IdeaLsView.dc.html" aria-label="رجع" style="width:44px;height:44px;border-radius:14px;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    <span style="flex:1;font-size:18px;font-weight:600">علاش هادي؟</span>
+    <button onClick="{{togglePaths}}" style="height:40px;padding:0 12px;border:0;border-radius:12px;background:rgba(0,0,0,.5);color:#fff;font-family:inherit;font-size:13px;font-weight:600">{{pathsLabel}}</button>
+  </div>
+  <div style="position:absolute;top:70px;bottom:16px;left:44px;width:290px;background:#fff;color:#171716;border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px;animation:pm-slide .35s ease both">
+    <span style="font-size:13px;font-weight:600;color:#03473F">القاعدة</span>
+    <span style="font-size:17px;font-weight:700;line-height:1.5">ملتقى بلا إشارات: اللي جاي من ليمنك يدوز اللول.</span>
+    <span style="font-size:14px;line-height:1.6;color:#33403A">الأخضر: الطوموبيل جاية من ليمنك. الأبيض: الطريق ديالك. كتوقف حتى تدوز.</span>
+    <div style="margin-top:auto;display:flex;gap:8px">
+      <a href="L2Rule.dc.html" style="flex:1;height:46px;border-radius:14px;background:#03473F;color:#fff;font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none">كمّل</a>
+      <button onClick="{{toggleAudio}}" aria-label="سمع الشرح" style="{{audioBtn}}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></button>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":844,"height":390}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { paths: true, playing: false }; }
+  renderVals() {
+    const s = this.state;
+    return { showPaths: s.paths, togglePaths: () => this.setState({ paths: !s.paths }), pathsLabel: s.paths ? 'خبّي الأسهم' : 'وريني الحركة',
+      toggleAudio: () => this.setState({ playing: !s.playing }),
+      audioBtn: 'width:46px;height:46px;border-radius:14px;border:0;display:flex;align-items:center;justify-content:center;' + (s.playing ? 'background:#CAED4F' : 'background:#EAF3EE') };
+  }
+}
+</script>
+</body>
+</html>

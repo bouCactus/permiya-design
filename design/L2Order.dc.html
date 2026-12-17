@@ -15,6 +15,18 @@ a{color:#171716}a:hover{color:#03473F}
 button{font-family:inherit;cursor:pointer}
 input{font-family:inherit}
 </style>
+<style>
+@keyframes pm-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pm-pop{0%{transform:scale(.92)}55%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes pm-shake{0%,100%{transform:none}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+@keyframes pm-pulse{0%{box-shadow:0 0 0 0 rgba(202,237,79,.7)}70%{box-shadow:0 0 0 14px rgba(202,237,79,0)}100%{box-shadow:0 0 0 0 rgba(202,237,79,0)}}
+@keyframes pm-dash{to{stroke-dashoffset:-36}}
+@keyframes pm-stamp{0%{opacity:0;transform:rotate(-12deg) scale(2.6)}60%{opacity:1;transform:rotate(-12deg) scale(.9)}100%{opacity:1;transform:rotate(-12deg) scale(1)}}
+@keyframes pm-fall{0%{transform:translateY(-30px) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(420px) rotate(600deg);opacity:0}}
+@keyframes pm-arrow{0%,100%{transform:translateX(0)}50%{transform:translateX(-10px)}}
+@keyframes pm-draw{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
 </helmet>
 <div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">  <div style="padding:18px 20px 0;display:flex;align-items:center;gap:10px">
     <a href="L2Exit.dc.html" aria-label="سد الدرس" style="width:40px;height:40px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
@@ -53,7 +65,7 @@ const OPT = (n, label, on, state) => {
     : state === 'wrong' ? 'background:#FBE4DF;border:2px solid #B8321F;color:#7A1E10'
     : on ? 'background:#fff;border:2px solid #03473F;color:#171716' : 'background:#fff;border:2px solid transparent;color:#171716';
   const badge = 'width:30px;height:30px;border-radius:9px;flex:none;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;' + (state === 'right' ? 'background:#2FB36B;color:#fff' : state === 'wrong' ? 'background:#B8321F;color:#fff' : on ? 'background:#03473F;color:#CAED4F' : 'background:#EAF3EE;color:#03473F');
-  return { n, label, style: base + look, badge };
+  return { n, label, style: base + look + 'animation:' + (state === 'right' ? 'pm-pop .4s ease' : state === 'wrong' ? 'pm-shake .4s ease' : 'pm-rise .4s ease both;animation-delay:' + (n * 70) + 'ms') + ';', badge };
 };
 const AUD = (self) => { const p = !!self.state.playing; return { playing: p, notPlaying: !p, toggleAudio: () => self.setState({ playing: !p }), audioLabel: p ? 'وقّف الصوت' : 'سمع بالدارجة', audioBtn: 'width:44px;height:44px;flex:none;border-radius:14px;border:0;display:flex;align-items:center;justify-content:center;' + (p ? 'background:#03473F' : 'background:#EAF3EE') }; };
 const BTN = (enabled) => 'width:100%;height:58px;border-radius:18px;border:0;font-size:18px;font-weight:600;font-family:inherit;display:flex;align-items:center;justify-content:center;text-decoration:none;' + (enabled ? 'background:#03473F;color:#fff' : 'background:#E1DFD6;color:#8A8F8B;pointer-events:none');
@@ -73,7 +85,7 @@ class Component extends DCLogic {
       return { name: c.name, num: k >= 0 ? String(k + 1) : '', hint: c.hint,
         hintStyle: this.state.hint ? `position:absolute;left:${c.hx}px;top:${c.hy}px;background:#171716;color:#CAED4F;font-size:11px;font-weight:600;border-radius:7px;padding:3px 7px;white-space:nowrap` : 'display:none',
         tap: () => { if (!full && k < 0) { const n = [...o, c.id]; const done = n.length === 3, good = done && n.every((id, i) => id === RIGHT[i]); this.setState({ order: n, tries: this.state.tries + (done && !good ? 1 : 0) }); } },
-        box: `position:absolute;left:${c.x}px;top:${c.y}px;width:${w}px;height:${h}px;border:0;padding:0;border-radius:8px;background:${c.color};box-shadow:${ring}`,
+        box: `position:absolute;left:${c.x}px;top:${c.y}px;width:${w}px;height:${h}px;border:0;padding:0;border-radius:8px;background:${c.color};box-shadow:${ring};` + (ok ? `transition:transform 1s ease-in ${0.3 + RIGHT.indexOf(c.id) * 1.1}s;transform:${c.id === "red" ? "translateY(300px)" : c.id === "white" ? "translateX(-330px)" : "translateY(-300px)"};` : full ? "animation:pm-shake .45s ease;" : "transition:box-shadow .2s;"),
         glass: 'position:absolute;border-radius:3px;background:#9CC3D5;' + (c.v ? 'left:4px;right:4px;top:8px;height:9px' : 'top:4px;bottom:4px;left:8px;width:9px'),
         badge: k >= 0 ? 'position:absolute;top:-12px;right:-12px;width:24px;height:24px;border-radius:50%;background:#03473F;color:#CAED4F;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center' : 'display:none' };
     });

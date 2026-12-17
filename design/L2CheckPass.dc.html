@@ -15,6 +15,18 @@ a{color:#171716}a:hover{color:#03473F}
 button{font-family:inherit;cursor:pointer}
 input{font-family:inherit}
 </style>
+<style>
+@keyframes pm-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pm-pop{0%{transform:scale(.92)}55%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes pm-shake{0%,100%{transform:none}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+@keyframes pm-pulse{0%{box-shadow:0 0 0 0 rgba(202,237,79,.7)}70%{box-shadow:0 0 0 14px rgba(202,237,79,0)}100%{box-shadow:0 0 0 0 rgba(202,237,79,0)}}
+@keyframes pm-dash{to{stroke-dashoffset:-36}}
+@keyframes pm-stamp{0%{opacity:0;transform:rotate(-12deg) scale(2.6)}60%{opacity:1;transform:rotate(-12deg) scale(.9)}100%{opacity:1;transform:rotate(-12deg) scale(1)}}
+@keyframes pm-fall{0%{transform:translateY(-30px) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(420px) rotate(600deg);opacity:0}}
+@keyframes pm-arrow{0%,100%{transform:translateX(0)}50%{transform:translateX(-10px)}}
+@keyframes pm-draw{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
 </helmet>
 <div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#03473F;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
   <div style="flex:1;padding:40px 22px 26px;display:flex;flex-direction:column;gap:14px;color:#fff">
@@ -22,7 +34,7 @@ input{font-family:inherit}
     <h1 style="margin:0;font-size:28px;font-weight:700;text-align:center;line-height:1.4"><span style="color:#CAED4F">9 من 10</span><br>دزتي نقطة التفتيش</h1>
     <div style="display:flex;justify-content:center;margin-top:4px"><svg aria-hidden="true" width="310" height="120" viewBox="0 0 310 120">
       <path d="M10 100 C 80 100, 90 40, 160 40 S 250 20, 300 20" fill="none" stroke="#0A5A4F" stroke-width="26" stroke-linecap="round"/>
-      <path d="M10 100 C 80 100, 90 40, 160 40" fill="none" stroke="#CAED4F" stroke-width="26" stroke-linecap="round"/>
+      <path d="M10 100 C 80 100, 90 40, 160 40" fill="none" stroke="#CAED4F" stroke-width="26" stroke-linecap="round" stroke-dasharray="400" style="animation:pm-draw 1.2s ease .3s both"/>
       <path d="M10 100 C 80 100, 90 40, 160 40 S 250 20, 300 20" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 9"/>
       <circle cx="160" cy="40" r="17" fill="#fff"/><path d="M152 40l6 6 11-12" fill="none" stroke="#03473F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
       <rect x="276" y="4" width="22" height="18" rx="4" fill="#fff"/><path d="M281 13l4 4 8-9" fill="none" stroke="#03473F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>

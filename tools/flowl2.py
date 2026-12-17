@@ -1,5 +1,5 @@
 import json,re
-W,H=2160,960
+W,H=1928,960
 BW,BH=176,60
 def cx(i): return 64+232*i
 STY={'w':'background: #ffffff; border: 1px solid #D6D4CB; color: #171716','d':'background: #03473F; color: #ffffff','l':'background: #CAED4F; color: #171716',
@@ -26,18 +26,18 @@ def right(y,i,j,aria): path([(cx(i)+BW,y+30),(cx(j),y+30)],aria=aria)
 # main lesson row
 y=230
 lab(cx(0),y-48,'One lesson · same 4 stages every time',w=500,bold=True)
-row=[('S03 Home','tab التمارين','d'),('S50 Route map','stations on a road','l'),('S51 Lesson intro','4 stages · 2 min','w'),('S52 شوف','guess first','w'),('S53 فهم','rule + diagram + audio','w'),('S54 طبّق','order the cars','w'),('S55 علاش؟','pick the reason','w'),('S56 Old-lesson question','mixed review','w'),('S57 Lesson done','rule stamped','m')]
+row=[('S03 Home','tab التمارين','d'),('S50 Route map','stations on a road','l'),('S52 شوف','guess first · 1st time: tip','w'),('S53 فهم','rule + diagram + audio','w'),('S54 طبّق','order the cars','w'),('S55 علاش؟','pick the reason','w'),('S56 Old-lesson question','mixed review','w'),('S57 Lesson done','rule stamped','m')]
 for i,(t,s,c) in enumerate(row):
     box(cx(i),y,t,s,c)
     if i: right(y,i-1,i,f'{row[i-1][0]} to {t}')
 # stage bracket
-path([(cx(3),y-14),(cx(6)+BW,y-14)],head=False); lab(cx(3)+200,y-34,'stages 1–4 · mistakes allowed · no fuel',w=320)
+path([(cx(2),y-14),(cx(5)+BW,y-14)],head=False); lab(cx(2)+200,y-34,'stages 1–4 · mistakes allowed · no fuel',w=320)
 # next lesson loop
-path([(cx(8)+88,y),(cx(8)+88,y-70),(cx(1)+120,y-70),(cx(1)+120,y)],aria='Lesson done back to route map'); lab(cx(5),y-90,'next lesson (الدرس الجاي)',w=260)
+path([(cx(7)+88,y),(cx(7)+88,y-70),(cx(1)+120,y-70),(cx(1)+120,y)],aria='Lesson done back to route map'); lab(cx(5),y-90,'next lesson (الدرس الجاي)',w=260)
 # retry loop on S54
-path([(cx(5)+140,y+60),(cx(5)+140,y+92),(cx(5)+36,y+92),(cx(5)+36,y+60)],aria='wrong order, try again'); lab(cx(5)+40,y+98,'wrong → عاود',w=120)
+path([(cx(4)+140,y+60),(cx(4)+140,y+92),(cx(4)+36,y+92),(cx(4)+36,y+60)],aria='wrong order, try again'); lab(cx(4)+40,y+98,'wrong → عاود',w=120)
 # spaced dashed from S57 to S29
-path([(cx(8)+88,y+60),(cx(8)+88,y+120),(cx(3)+88,y+120),(cx(3)+88,405)],dash=True,aria='Rule comes back later in review'); lab(cx(6),y+126,'comes back after 3 days, then 1 week',w=300)
+path([(cx(7)+88,y+60),(cx(7)+88,y+120),(cx(3)+88,y+120),(cx(3)+88,405)],dash=True,aria='Rule comes back later in review'); lab(cx(5),y+126,'comes back after 3 days, then 1 week',w=300)
 # trunk from S50
 TX=cx(1)+60
 path([(TX,y+60),(TX,685)],head=False); lab(TX+8,y+70,'from S50',w=80)
@@ -58,13 +58,13 @@ box(cx(5),y4,'Passed · 8 or more','next part of the road + 1 fuel','m'); path([
 box(cx(6),y4,'S50 Route map','next part unlocked','l'); right(y4,5,6,'passed to route map')
 path([(cx(4)+60,y4+30),(cx(4)+60,y4+155),(cx(5),y4+155)],aria='questions to failed'); lab(cx(4)+70,y4+100,'under 8',w=80)
 box(cx(5),y4+125,'Not yet · under 8','shows the weak lessons','r'); box(cx(6),y4+125,'S52 → S56','redo the weak lesson'); right(y4+125,5,6,'failed to weak lesson')
-head='<div style="position: absolute; left: 64px; top: 40px; font-size: 30px; font-weight: 600; color: #171716">User flow · Learning v2 (طريق التعلم)</div>\n<div style="position: absolute; left: 64px; top: 84px; width: 2000px; font-size: 15px; color: #4F5652">Separate from the main flow. From the التمارين tab: lessons along the road, the rule book and review, and a checkpoint every 4 lessons.</div>'
-foot='<div style="position: absolute; left: 64px; top: 890px; width: 2000px; font-size: 13px; line-height: 18px; color: #4F5652">✕ on any stage goes back to S50. Lessons and review cost no fuel; only the checkpoint gives +1 fuel when passed (proposal). Every rule you understand is added to the rule book and comes back in review before you forget it.</div>'
+head='<div style="position: absolute; left: 64px; top: 40px; font-size: 30px; font-weight: 600; color: #171716">User flow · Learning v2 (طريق التعلم)</div>\n<div style="position: absolute; left: 64px; top: 84px; width: 1800px; font-size: 15px; color: #4F5652">Separate from the main flow. From the التمارين tab: lessons along the road, the rule book and review, and a checkpoint every 4 lessons.</div>'
+foot='<div style="position: absolute; left: 64px; top: 890px; width: 1800px; font-size: 13px; line-height: 18px; color: #4F5652">No intro screen: “بدا الدرس” opens S52 directly (S51 is now the Lesson structure system rule). ✕ on any stage goes back to S50. Lessons and review cost no fuel; only the checkpoint gives +1 fuel when passed (proposal). Every rule you understand is added to the rule book and comes back in review before you forget it.</div>'
 body=f'<div style="position: relative; width: {W}px; height: {H}px; background: #F5F4EE; font-family: \'Readex Pro\', sans-serif; color: #171716">\n'+'\n'.join(arrows+out)+'\n'+head+'\n'+foot+'\n</div>'
-src=open('/home/claude/work/canvas/project/Flow.dc.html').read()
+src=open('/home/claude/work/live2/FlowL2.dc.html').read()
 a=src.index('<div style="position: relative; width: '); b=src.index('</x-dc>')
 src=src[:a]+body+'\n'+src[b:]
 src=re.sub(r'"\$preview":\{"width":\d+,"height":\d+\}',f'"$preview":{{"width":{W},"height":{H}}}',src)
 src=re.sub(r'<title>[^<]*</title>','<title>User flow · Learning v2</title>',src)
-open('/home/claude/work/canvas/project/FlowL2.dc.html','w').write(src)
+open('/home/claude/work/live2/FlowL2.dc.html','w').write(src)
 print('ok')

@@ -20,17 +20,17 @@ input{font-family:inherit}
   <div style="flex:1;padding:40px 22px 26px;display:flex;flex-direction:column;gap:14px;color:#fff">
     <div style="font-size:14px;color:#BFD8CE;text-align:center">قواعد الأسبقية · كمّلتي 4 مراحل</div>
     <h1 style="margin:0;font-size:26px;font-weight:600;text-align:center">زدتي قاعدة جديدة للدفتر</h1>
-    <div style="position:relative;background:#fff;color:#171716;border-radius:22px;padding:16px 16px 30px;display:flex;flex-direction:column;gap:10px;margin-top:6px;transform:rotate(-1.5deg)">
+    <a href="L2Rule.dc.html" aria-label="شوف القاعدة مرة أخرى" style="position:relative;background:#fff;color:#171716;border-radius:22px;padding:16px 16px 30px;display:flex;flex-direction:column;gap:10px;margin-top:6px;transform:rotate(-1.5deg);text-decoration:none">
       <div style="display:flex;align-items:center;gap:10px"><span style="width:44px;height:44px;border-radius:12px;background:#EAF3EE;display:flex;align-items:center;justify-content:center"><img src="/_blob/a2e2765a6839e993cfcba573a759509d" alt="" style="width:32px;height:32px;object-fit:contain"></span><span style="flex:1"><span style="display:block;font-size:12px;color:#4F5652">القاعدة 25 · قواعد السير</span><span style="display:block;font-size:16px;font-weight:600">الأسبقية لليمن</span></span></div>
       <div style="font-size:15px;line-height:1.6;color:#33403A">ملتقى بلا إشارات: اللي جاي من ليمنك يدوز اللول.</div>
       <span style="position:absolute;left:14px;bottom:-14px;transform:rotate(-12deg);border:3px solid #B8321F;color:#B8321F;border-radius:10px;padding:2px 10px;font-size:16px;font-weight:700;background:#fff">مفهومة</span>
-    </div>
+    </a>
     <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px">
       <div style="background:#0A5A4F;border-radius:16px;padding:12px 4px;text-align:center"><div style="font-size:19px;font-weight:700;color:#CAED4F" dir="ltr">2:10</div><div style="font-size:12px;color:#BFD8CE">دقيقة</div></div>
       <div style="background:#0A5A4F;border-radius:16px;padding:12px 4px;text-align:center"><div style="font-size:19px;font-weight:700;color:#CAED4F">3 من 3</div><div style="font-size:12px;color:#BFD8CE">صحاح</div></div>
-      <div style="background:#0A5A4F;border-radius:16px;padding:12px 4px;text-align:center"><div style="font-size:19px;font-weight:700;color:#CAED4F">صحيح</div><div style="font-size:12px;color:#BFD8CE">التوقع</div></div>
+      <a href="Readiness.dc.html" style="background:#0A5A4F;border-radius:16px;padding:12px 4px;text-align:center;text-decoration:none"><div style="font-size:19px;font-weight:700;color:#CAED4F" dir="ltr">+3%</div><div style="font-size:12px;color:#BFD8CE">الجاهزية</div></a>
     </div>
-    <div style="background:#0A5A4F;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:14px;line-height:1.5"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#CAED4F" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>غادي نسولوك عليها مرة أخرى من بعد 3 أيام، ومن بعد سيمانة.</span></div>
+    <button onClick="{{toggle}}" style="border:0;background:#0A5A4F;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;font-size:14px;line-height:1.5;color:#fff;font-family:inherit;text-align:right"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#CAED4F" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span style="flex:1">{{remText}}</span><span style="{{track}}"><span style="{{knob}}"></span></span></button>
     <a href="L2Route.dc.html" style="margin-top:auto;height:58px;border-radius:18px;background:#CAED4F;color:#171716;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none">الدرس الجاي: تغيير الاتجاه</a>
     <a href="L2RuleBook.dc.html" style="font-size:15px;color:#BFD8CE;text-decoration:none;text-align:center;padding:4px">حل دفتر القواعد</a>
   </div>
@@ -38,7 +38,14 @@ input{font-family:inherit}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
-  renderVals() { return {}; }
+  constructor(p){ super(p); this.state = { on: true }; }
+  renderVals() {
+    const on = this.state.on;
+    return { toggle: () => this.setState({ on: !on }),
+      remText: on ? 'غادي نفكّروك فيها من بعد 3 أيام، ومن بعد سيمانة.' : 'التذكير مطفي. القاعدة تقدر تضعاف بلا مراجعة.',
+      track: 'width:44px;height:26px;border-radius:13px;flex:none;position:relative;background:' + (on ? '#CAED4F' : '#3A6B61'),
+      knob: 'position:absolute;top:3px;width:20px;height:20px;border-radius:50%;background:' + (on ? '#03473F' : '#fff') + ';' + (on ? 'left:3px' : 'right:3px') };
+  }
 }
 </script>
 </body>

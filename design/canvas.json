@@ -1,1 +1,774 @@
-{"v": 3, "attachments": {}, "boards": {"Account.dc.html": {"h": 844, "is_interactive": true, "title": "S13 – Account (الحساب tab)", "w": 390, "x": 940, "y": 5023}, "Artboard-2mnt.dc.html": {"h": 1293, "handmade": true, "title": "ideas", "w": 1842, "x": -2765, "y": 1244}, "Badges.dc.html": {"h": 844, "is_interactive": true, "title": "S38 – Badges", "w": 390, "x": 940, "y": 9999}, "BiteCard.dc.html": {"h": 844, "is_interactive": true, "title": "S26 – Bite card (swipe)", "w": 390, "x": 940, "y": 7511}, "BiteDone.dc.html": {"h": 844, "is_interactive": true, "title": "S28 – Bite done", "w": 390, "x": 1880, "y": 7511}, "CourseDone.dc.html": {"h": 844, "is_interactive": true, "title": "S42 – Course complete", "w": 390, "x": 2820, "y": 9999}, "CourseMap.dc.html": {"h": 844, "is_interactive": true, "title": "S25 – Course map", "w": 390, "x": 470, "y": 7511}, "DailyReview.dc.html": {"h": 844, "is_interactive": true, "title": "S29 – Daily review (flashcards)", "w": 390, "x": 2350, "y": 7511}, "Downloads.dc.html": {"h": 844, "is_interactive": true, "title": "S39 – Offline lessons", "w": 390, "x": 1410, "y": 9999}, "ExamHistory.dc.html": {"h": 844, "is_interactive": true, "title": "S47 – Exam history", "w": 390, "x": 1410, "y": 11243}, "ExamMistakes.dc.html": {"h": 844, "is_interactive": true, "title": "S46 – Exam mistakes by topic", "w": 390, "x": 940, "y": 11243}, "ExamStart.dc.html": {"h": 844, "is_interactive": true, "title": "S03.1 – Exam start (الامتحان tab)", "w": 390, "x": 1880, "y": 1244}, "Feedback.dc.html": {"h": 844, "is_interactive": true, "title": "S07 – Answer review & explanation", "w": 390, "x": 4218, "y": 1244}, "Flow.dc.html": {"h": 2215, "title": "S08 – User flow", "w": 3560, "x": 0, "y": 2488}, "FuelIntro.dc.html": {"h": 844, "is_interactive": true, "title": "S02b – How fuel works", "w": 390, "x": 940, "y": 1244}, "Home-w250.dc.html": {"h": 844, "is_interactive": true, "title": "S03 – Home · v1 copy", "w": 390, "x": -2144, "y": 1423}, "HomeV2.dc.html": {"h": 844, "is_interactive": true, "title": "S03 – Home · v2 (fuel + points)", "w": 390, "x": -2662, "y": 1423}, "HomeV3.dc.html": {"h": 844, "is_interactive": true, "title": "S03 – Home · v3 (clean)", "w": 390, "x": 1410, "y": 1244}, "LearnHome.dc.html": {"h": 844, "is_interactive": true, "title": "S24 – Learn home (التمارين tab)", "w": 390, "x": 0, "y": 7511}, "Lesson.dc.html": {"h": 844, "is_interactive": true, "title": "S10 – Lesson · old", "w": 390, "x": -2295, "y": 2840}, "LessonDone.dc.html": {"h": 844, "is_interactive": true, "title": "S32 – Lesson done + recap", "w": 390, "x": 940, "y": 8755}, "Main.dc.html": {"h": 844, "title": "S00 – Brand & UI kit", "w": 1100, "x": 0, "y": 0}, "MatchPairs.dc.html": {"h": 844, "is_interactive": true, "title": "S31 – Card type: match pairs", "w": 390, "x": 470, "y": 8755}, "MyMistakes.dc.html": {"h": 844, "is_interactive": true, "title": "S17 – My mistakes", "w": 390, "x": 1880, "y": 5023}, "NoInternet.dc.html": {"h": 844, "is_interactive": true, "title": "S43 – No internet (learning)", "w": 390, "x": 3290, "y": 9999}, "Notifications.dc.html": {"h": 844, "is_interactive": true, "title": "S23 – Notifications permission", "w": 390, "x": 1880, "y": 6267}, "Onboarding-iozn.dc.html": {"h": 844, "is_interactive": true, "title": "S02 – Onboarding copy", "w": 390, "x": -1677, "y": 1423}, "Onboarding.dc.html": {"h": 844, "is_interactive": true, "title": "S02 – Onboarding", "w": 390, "x": 470, "y": 1244}, "OutOfFuel.dc.html": {"h": 844, "is_interactive": true, "title": "S12 – Out of fuel", "w": 390, "x": 470, "y": 5023}, "PracticeDone.dc.html": {"h": 844, "is_interactive": true, "title": "S16 – Practice finished · old", "w": 390, "x": -1355, "y": 2840}, "PracticeQuestion.dc.html": {"h": 844, "is_interactive": true, "title": "S11 – Practice question (instant answer)", "w": 390, "x": 0, "y": 5023}, "Progress.dc.html": {"h": 844, "is_interactive": true, "title": "S37 – My progress (week)", "w": 390, "x": 470, "y": 9999}, "Question.dc.html": {"h": 844, "is_interactive": true, "title": "S04b – Practice variant: spot it first (not in exam)", "w": 390, "x": 2820, "y": 1244}, "QuestionNight.dc.html": {"h": 844, "is_interactive": true, "title": "S05 – Exam question · night variant", "w": 390, "x": 3290, "y": 1244}, "QuestionV2-uihm.dc.html": {"h": 844, "is_interactive": true, "title": "S04 – Exam question", "w": 390, "x": 2350, "y": 1244}, "QuickCheck.dc.html": {"h": 844, "is_interactive": true, "title": "S27 – Quick check (true / false)", "w": 390, "x": 1410, "y": 7511}, "QuitExam.dc.html": {"h": 844, "is_interactive": true, "title": "S19 – Quit exam?", "w": 390, "x": 0, "y": 6267}, "Readiness.dc.html": {"h": 844, "is_interactive": true, "title": "S48 – Readiness for the real exam", "w": 390, "x": 1880, "y": 11243}, "ReminderTime.dc.html": {"h": 844, "is_interactive": true, "title": "S40 – Reminder time", "w": 390, "x": 1880, "y": 9999}, "Results.dc.html": {"h": 844, "is_interactive": true, "title": "S06 – Exam results", "w": 390, "x": 3735, "y": 1244}, "ResultsFail.dc.html": {"h": 844, "is_interactive": true, "title": "S06b – Exam results · failed", "w": 390, "x": 470, "y": 11243}, "ReviewDone.dc.html": {"h": 844, "is_interactive": true, "title": "S33 – Review done", "w": 390, "x": 1410, "y": 8755}, "SavedCards.dc.html": {"h": 844, "is_interactive": true, "title": "S34 – Saved cards", "w": 390, "x": 1880, "y": 8755}, "Search.dc.html": {"h": 844, "is_interactive": true, "title": "S41 – Search", "w": 390, "x": 2350, "y": 9999}, "SignDetail.dc.html": {"h": 844, "is_interactive": true, "title": "S21 – Sign detail", "w": 390, "x": 940, "y": 6267}, "SignIn.dc.html": {"h": 844, "is_interactive": true, "title": "S14 – Sign in (phone + code)", "w": 390, "x": 1410, "y": 5023}, "Signs.dc.html": {"h": 844, "is_interactive": true, "title": "S18 – Road signs library", "w": 390, "x": 2350, "y": 5023}, "Splash.dc.html": {"h": 844, "is_interactive": true, "title": "S01 – Splash", "w": 390, "x": 0, "y": 1244}, "SpotIt.dc.html": {"h": 844, "is_interactive": true, "title": "S30 – Card type: spot it in the photo", "w": 390, "x": 0, "y": 8755}, "Streak.dc.html": {"h": 844, "is_interactive": true, "title": "S22 – Daily streak", "w": 390, "x": 1410, "y": 6267}, "StreakRescue.dc.html": {"h": 844, "is_interactive": true, "title": "S35 – Streak rescue (evening)", "w": 390, "x": 2350, "y": 8755}, "SubTopics.dc.html": {"h": 844, "is_interactive": true, "title": "S15 – Sub-topics · old", "w": 390, "x": -1825, "y": 2840}, "TimeUp.dc.html": {"h": 844, "is_interactive": true, "title": "S20 – Time is up", "w": 390, "x": 470, "y": 6267}, "Topics.dc.html": {"h": 844, "is_interactive": true, "title": "S09 – Practice topics (التمارين tab) · old", "w": 390, "x": -2765, "y": 2840}, "VideoBite.dc.html": {"h": 844, "is_interactive": true, "title": "S36 – Card type: NARSA video", "w": 390, "x": 0, "y": 9999}, "VideoQuestion.dc.html": {"h": 844, "is_interactive": true, "title": "S45 – Exam: video question", "w": 390, "x": 0, "y": 11243}, "L2Route.dc.html": {"h": 844, "is_interactive": true, "title": "S50 – Route map (learning v2)", "w": 390, "x": 0, "y": 12547}, "L2Intro.dc.html": {"h": 844, "is_interactive": true, "title": "S51 – Lesson intro · 4 stages", "w": 390, "x": 470, "y": 12547}, "L2Predict.dc.html": {"h": 844, "is_interactive": true, "title": "S52 – Stage 1 شوف · predict first", "w": 390, "x": 940, "y": 12547}, "L2Rule.dc.html": {"h": 844, "is_interactive": true, "title": "S53 – Stage 2 فهم · rule + diagram", "w": 390, "x": 1410, "y": 12547}, "L2Order.dc.html": {"h": 844, "is_interactive": true, "title": "S54 – Stage 3 طبّق · order the cars", "w": 390, "x": 1880, "y": 12547}, "L2Why.dc.html": {"h": 844, "is_interactive": true, "title": "S55 – Stage 4 علاش · explain why", "w": 390, "x": 2350, "y": 12547}, "L2Mixed.dc.html": {"h": 844, "is_interactive": true, "title": "S56 – Mixed question (old lesson)", "w": 390, "x": 2820, "y": 12547}, "L2Done.dc.html": {"h": 844, "is_interactive": true, "title": "S57 – Lesson done · rule stamped", "w": 390, "x": 3290, "y": 12547}, "L2RuleBook.dc.html": {"h": 844, "is_interactive": true, "title": "S58 – Rule book", "w": 390, "x": 3760, "y": 12547}, "L2Checkpoint.dc.html": {"h": 844, "is_interactive": true, "title": "S59 – Checkpoint (mini exam)", "w": 390, "x": 4230, "y": 12547}, "FlowL2.dc.html": {"h": 960, "title": "S08b – User flow · Learning v2", "w": 2160, "x": 0, "y": 13591}}, "createdOnFiles": {"at": "2026-12-15T20:40:00Z", "v": 1}, "designSystems": [], "launch": {"view": "canvas"}, "noteOrder": ["t1", "t2", "t3", "s1", "idx", "sys", "t4", "t5", "ideasOld", "t6", "learn", "t7", "t8", "t9", "t10", "l2why"], "notes": {"ideasOld": {"kind": "title1", "maxW": 1830, "text": "ideas · old practice (before NARSA courses)", "w": 240, "x": -2765, "y": 2600}, "idx": {"text": "Screen index\nS00 Brand & UI kit\nS01 Splash\nS02 Onboarding\nS02b How fuel works\nS03 Home · v3 (clean) ← current\nS03.1 Exam start (الامتحان tab)\nS04 Exam question\nS04b Practice variant: spot it first\nS05 Exam question · night variant\nS06 Exam results\nS06b Exam results · failed\nS07 Answer review & explanation\nS08 User flow\nS11 Practice question\nS12 Out of fuel\nS13 Account\nS14 Sign in\nS17 My mistakes\nS18 Road signs library\nS19 Quit exam?\nS20 Time is up\nS21 Sign detail\nS22 Daily streak\nS23 Notifications permission\nS24 Learn home (التمارين)\nS25 Course map\nS26 Bite card\nS27 Quick check\nS28 Bite done\nS29 Daily review\nS30 Spot it (card type)\nS31 Match pairs (card type)\nS32 Lesson done\nS33 Review done\nS34 Saved cards\nS35 Streak rescue\nS36 Video card\nS37 My progress\nS38 Badges\nS39 Offline lessons\nS40 Reminder time\nS41 Search\nS42 Course complete\nS43 No internet\nS45 Video question\nS46 Exam mistakes\nS47 Exam history\nS48 Readiness\n\nIdeas board (not used): Practice topics, Lesson, Sub-topics, Practice finished, Home v1, Home v2 (fuel + points), Exam question v2 (new NARSA formats)\nS50–S59 Learning v2 (route map, 4-stage lesson, rule book, checkpoint)\nS08b User flow · Learning v2", "w": 340, "x": 1540, "y": 0}, "learn": {"fill": "green", "text": "How the learning system works\n\n• 55 NARSA lessons cut into 2-minute 'طراف' (bites) of 3–5 swipe cards.\n• One big idea per card: picture + one Darija line + audio.\n• Every bite has 1–2 quick true/false checks (testing effect). No fuel used.\n• 1 bite a day keeps the streak – easy to keep, extra bites are a bonus.\n• Daily review: 5 flashcards from older lessons, chosen just before you forget them (spaced repetition).\n• Course order follows NARSA's 6 axes; nothing is locked.\n• Card types mix so it never feels the same: info card, tap-the-photo, true/false, match pairs.\n• Last bite of a lesson → recap + 5 real exam questions.\n• Evening: if no bite yet, a 1-minute 'rescue' bite saves the streak.", "w": 420, "x": 2820, "y": 7511}, "s1": {"fill": "teal", "text": "Permiya – logo and colors applied to every screen. Double-click any text to edit it; tap Play on a screen to click through the prototype.", "w": 320, "x": 1180, "y": 0}, "sys": {"fill": "green", "text": "Home v2 – fuel, points & the quiet online push\n\nFUEL (health, 5 bars): each wrong answer = −1. Empty tank = practice stops. Refills +1 every 30 min online; offline it refills only once you reconnect (server clock).\n\nPOINTS: earned per correct answer. Online = x2 points. Offline answers still count, but their points wait in a 'pending' pocket and only land when the app syncs.\n\nONLINE-ONLY REWARDS: daily chest (+20 points, +1 fuel), city league ranking, live duels with friends, streak freeze.\n\nOFFLINE (silent fallback): the last downloaded question pack + lessons keep working on a bus or in the mountains. No 'offline mode' switch is ever shown – only the small green dot on the logo turns grey.", "w": 420, "x": 4700, "y": 1244}, "t1": {"kind": "title1", "maxW": 1100, "text": "Brand", "w": 240, "x": 0, "y": -300}, "t2": {"kind": "title1", "maxW": 4620, "text": "App screens (tap Play to click through)", "w": 240, "x": 0, "y": 944}, "t3": {"kind": "title1", "maxW": 2856, "text": "User flow", "w": 240, "x": 0, "y": 2188}, "t4": {"kind": "title1", "maxW": 2740, "text": "Practice & account", "w": 240, "x": 0, "y": 4723}, "t5": {"kind": "title1", "maxW": 2270, "text": "Exam moments & extras", "w": 240, "x": 0, "y": 5967}, "t6": {"kind": "title1", "maxW": 2740, "text": "Learning system · NARSA courses", "w": 240, "x": 0, "y": 7211}, "t7": {"kind": "title1", "maxW": 2740, "text": "Learning system · more card types & moments", "w": 240, "x": 0, "y": 8455}, "t8": {"kind": "title1", "maxW": 3700, "text": "Learning system · progress, offline & settings", "w": 240, "x": 0, "y": 9699}, "t9": {"kind": "title1", "maxW": 2740, "text": "Exam · more screens", "w": 240, "x": 0, "y": 10943}, "t10": {"x": 0, "y": 12247, "text": "Learning v2 · طريق التعلم (new learning strategy)", "kind": "title1", "maxW": 4600}, "l2why": {"x": 4700, "y": 12547, "w": 460, "fill": "green", "text": "Learning v2 – the strategy\n\nEvery lesson follows the same 4 stages, so it never feels random:\n1. شوف – guess before learning (pretesting). A wrong guess is fine and nothing counts.\n2. فهم – one rule shown as a picture + one Darija line + audio (dual coding), plus a real-life example.\n3. طبّق – do it yourself on a top-down junction: tap the cars in the right order (like RAPT hazard training).\n4. علاش؟ – pick why the answer is right (elaborative interrogation).\nThen 1 question from an older lesson (interleaving + spacing).\n\nRoad theme ties it to the app: lessons are stations on a road, review is a fuel station, every 4 lessons a checkpoint mini exam that looks like the real exam.\nRules you understand are stamped into a rule book; each has a memory bar that fades and brings you back to review."}}, "order": ["Artboard-2mnt.dc.html", "Main.dc.html", "Splash.dc.html", "Onboarding.dc.html", "FuelIntro.dc.html", "HomeV2.dc.html", "HomeV3.dc.html", "ExamStart.dc.html", "Question.dc.html", "QuestionNight.dc.html", "Feedback.dc.html", "Results.dc.html", "Flow.dc.html", "Home-w250.dc.html", "QuestionV2-uihm.dc.html", "Topics.dc.html", "Lesson.dc.html", "PracticeQuestion.dc.html", "OutOfFuel.dc.html", "Account.dc.html", "SignIn.dc.html", "SubTopics.dc.html", "PracticeDone.dc.html", "MyMistakes.dc.html", "Signs.dc.html", "Onboarding-iozn.dc.html", "QuitExam.dc.html", "TimeUp.dc.html", "SignDetail.dc.html", "Streak.dc.html", "Notifications.dc.html", "LearnHome.dc.html", "CourseMap.dc.html", "BiteCard.dc.html", "QuickCheck.dc.html", "BiteDone.dc.html", "DailyReview.dc.html", "SpotIt.dc.html", "MatchPairs.dc.html", "LessonDone.dc.html", "ReviewDone.dc.html", "SavedCards.dc.html", "StreakRescue.dc.html", "VideoBite.dc.html", "Progress.dc.html", "Badges.dc.html", "Downloads.dc.html", "ReminderTime.dc.html", "Search.dc.html", "CourseDone.dc.html", "NoInternet.dc.html", "VideoQuestion.dc.html", "ResultsFail.dc.html", "ExamMistakes.dc.html", "ExamHistory.dc.html", "Readiness.dc.html", "L2Route.dc.html", "L2Intro.dc.html", "L2Predict.dc.html", "L2Rule.dc.html", "L2Order.dc.html", "L2Why.dc.html", "L2Mixed.dc.html", "L2Done.dc.html", "L2RuleBook.dc.html", "L2Checkpoint.dc.html", "FlowL2.dc.html"], "pages": [], "title": "Driving theory app – design workspace"}
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Account.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S13 – Account (الحساب tab)",
+      "w": 390,
+      "x": 940,
+      "y": 5023
+    },
+    "Artboard-2mnt.dc.html": {
+      "h": 1293,
+      "handmade": true,
+      "title": "ideas",
+      "w": 1842,
+      "x": -2765,
+      "y": 1244
+    },
+    "Badges.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S38 – Badges",
+      "w": 390,
+      "x": 940,
+      "y": 9999
+    },
+    "BiteCard.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S26 – Bite card (swipe)",
+      "w": 390,
+      "x": 940,
+      "y": 7511
+    },
+    "BiteDone.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S28 – Bite done",
+      "w": 390,
+      "x": 1880,
+      "y": 7511
+    },
+    "CourseDone.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S42 – Course complete",
+      "w": 390,
+      "x": 2820,
+      "y": 9999
+    },
+    "CourseMap.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S25 – Course map",
+      "w": 390,
+      "x": 470,
+      "y": 7511
+    },
+    "DailyReview.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S29 – Daily review (flashcards)",
+      "w": 390,
+      "x": 2350,
+      "y": 7511
+    },
+    "Downloads.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S39 – Offline lessons",
+      "w": 390,
+      "x": 1410,
+      "y": 9999
+    },
+    "ExamHistory.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S47 – Exam history",
+      "w": 390,
+      "x": 1410,
+      "y": 11243
+    },
+    "ExamMistakes.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S46 – Exam mistakes by topic",
+      "w": 390,
+      "x": 940,
+      "y": 11243
+    },
+    "ExamStart.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S03.1 – Exam start (الامتحان tab)",
+      "w": 390,
+      "x": 1880,
+      "y": 1244
+    },
+    "Feedback.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S07 – Answer review & explanation",
+      "w": 390,
+      "x": 4218,
+      "y": 1244
+    },
+    "Flow.dc.html": {
+      "h": 2215,
+      "title": "S08 – User flow",
+      "w": 3560,
+      "x": 0,
+      "y": 2488
+    },
+    "FlowL2.dc.html": {
+      "h": 960,
+      "title": "S08b – User flow · Learning v2",
+      "w": 1928,
+      "x": 0,
+      "y": 13591
+    },
+    "FuelIntro.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S02b – How fuel works",
+      "w": 390,
+      "x": 940,
+      "y": 1244
+    },
+    "Home-w250.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S03 – Home · v1 copy",
+      "w": 390,
+      "x": -2144,
+      "y": 1423
+    },
+    "HomeV2.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S03 – Home · v2 (fuel + points)",
+      "w": 390,
+      "x": -2662,
+      "y": 1423
+    },
+    "HomeV3.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S03 – Home · v3 (clean)",
+      "w": 390,
+      "x": 1410,
+      "y": 1244
+    },
+    "L2Checkpoint.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S59 – Checkpoint (mini exam)",
+      "w": 390,
+      "x": 3760,
+      "y": 12547
+    },
+    "L2Done.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S57 – Lesson done · rule stamped",
+      "w": 390,
+      "x": 2820,
+      "y": 12547
+    },
+    "L2Intro.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S51 – Lesson intro (retired → now a system rule)",
+      "w": 390,
+      "x": -885,
+      "y": 2840
+    },
+    "L2Mixed.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S56 – Mixed question (old lesson)",
+      "w": 390,
+      "x": 2350,
+      "y": 12547
+    },
+    "L2Order.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S54 – Stage 3 طبّق · order the cars",
+      "w": 390,
+      "x": 1410,
+      "y": 12547
+    },
+    "L2Predict.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S52 – Stage 1 شوف · predict first",
+      "w": 390,
+      "x": 470,
+      "y": 12547
+    },
+    "L2Route.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S50 – Route map (learning v2)",
+      "w": 390,
+      "x": 0,
+      "y": 12547
+    },
+    "L2Rule.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S53 – Stage 2 فهم · rule + diagram",
+      "w": 390,
+      "x": 940,
+      "y": 12547
+    },
+    "L2RuleBook.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S58 – Rule book",
+      "w": 390,
+      "x": 3290,
+      "y": 12547
+    },
+    "L2Why.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S55 – Stage 4 علاش · explain why",
+      "w": 390,
+      "x": 1880,
+      "y": 12547
+    },
+    "LearnHome.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S24 – Learn home (التمارين tab)",
+      "w": 390,
+      "x": 0,
+      "y": 7511
+    },
+    "Lesson.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S10 – Lesson · old",
+      "w": 390,
+      "x": -2295,
+      "y": 2840
+    },
+    "LessonDone.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S32 – Lesson done + recap",
+      "w": 390,
+      "x": 940,
+      "y": 8755
+    },
+    "Main.dc.html": {
+      "h": 844,
+      "title": "S00 – Brand & UI kit",
+      "w": 1100,
+      "x": 0,
+      "y": 0
+    },
+    "MatchPairs.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S31 – Card type: match pairs",
+      "w": 390,
+      "x": 470,
+      "y": 8755
+    },
+    "MyMistakes.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S17 – My mistakes",
+      "w": 390,
+      "x": 1880,
+      "y": 5023
+    },
+    "NoInternet.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S43 – No internet (learning)",
+      "w": 390,
+      "x": 3290,
+      "y": 9999
+    },
+    "Notifications.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S23 – Notifications permission",
+      "w": 390,
+      "x": 1880,
+      "y": 6267
+    },
+    "Onboarding-iozn.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S02 – Onboarding copy",
+      "w": 390,
+      "x": -1677,
+      "y": 1423
+    },
+    "Onboarding.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S02 – Onboarding",
+      "w": 390,
+      "x": 470,
+      "y": 1244
+    },
+    "OutOfFuel.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S12 – Out of fuel",
+      "w": 390,
+      "x": 470,
+      "y": 5023
+    },
+    "PracticeDone.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S16 – Practice finished · old",
+      "w": 390,
+      "x": -1355,
+      "y": 2840
+    },
+    "PracticeQuestion.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S11 – Practice question (instant answer)",
+      "w": 390,
+      "x": 0,
+      "y": 5023
+    },
+    "Progress.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S37 – My progress (week)",
+      "w": 390,
+      "x": 470,
+      "y": 9999
+    },
+    "Question.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S04b – Practice variant: spot it first (not in exam)",
+      "w": 390,
+      "x": 2820,
+      "y": 1244
+    },
+    "QuestionNight.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S05 – Exam question · night variant",
+      "w": 390,
+      "x": 3290,
+      "y": 1244
+    },
+    "QuestionV2-uihm.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S04 – Exam question",
+      "w": 390,
+      "x": 2350,
+      "y": 1244
+    },
+    "QuickCheck.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S27 – Quick check (true / false)",
+      "w": 390,
+      "x": 1410,
+      "y": 7511
+    },
+    "QuitExam.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S19 – Quit exam?",
+      "w": 390,
+      "x": 0,
+      "y": 6267
+    },
+    "Readiness.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S48 – Readiness for the real exam",
+      "w": 390,
+      "x": 1880,
+      "y": 11243
+    },
+    "ReminderTime.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S40 – Reminder time",
+      "w": 390,
+      "x": 1880,
+      "y": 9999
+    },
+    "Results.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S06 – Exam results",
+      "w": 390,
+      "x": 3735,
+      "y": 1244
+    },
+    "ResultsFail.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S06b – Exam results · failed",
+      "w": 390,
+      "x": 470,
+      "y": 11243
+    },
+    "ReviewDone.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S33 – Review done",
+      "w": 390,
+      "x": 1410,
+      "y": 8755
+    },
+    "SavedCards.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S34 – Saved cards",
+      "w": 390,
+      "x": 1880,
+      "y": 8755
+    },
+    "Search.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S41 – Search",
+      "w": 390,
+      "x": 2350,
+      "y": 9999
+    },
+    "SignDetail.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S21 – Sign detail",
+      "w": 390,
+      "x": 940,
+      "y": 6267
+    },
+    "SignIn.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S14 – Sign in (phone + code)",
+      "w": 390,
+      "x": 1410,
+      "y": 5023
+    },
+    "Signs.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S18 – Road signs library",
+      "w": 390,
+      "x": 2350,
+      "y": 5023
+    },
+    "Splash.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S01 – Splash",
+      "w": 390,
+      "x": 0,
+      "y": 1244
+    },
+    "SpotIt.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S30 – Card type: spot it in the photo",
+      "w": 390,
+      "x": 0,
+      "y": 8755
+    },
+    "Streak.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S22 – Daily streak",
+      "w": 390,
+      "x": 1410,
+      "y": 6267
+    },
+    "StreakRescue.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S35 – Streak rescue (evening)",
+      "w": 390,
+      "x": 2350,
+      "y": 8755
+    },
+    "SubTopics.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S15 – Sub-topics · old",
+      "w": 390,
+      "x": -1825,
+      "y": 2840
+    },
+    "TimeUp.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S20 – Time is up",
+      "w": 390,
+      "x": 470,
+      "y": 6267
+    },
+    "Topics.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S09 – Practice topics (التمارين tab) · old",
+      "w": 390,
+      "x": -2765,
+      "y": 2840
+    },
+    "VideoBite.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S36 – Card type: NARSA video",
+      "w": 390,
+      "x": 0,
+      "y": 9999
+    },
+    "VideoQuestion.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "S45 – Exam: video question",
+      "w": 390,
+      "x": 0,
+      "y": 11243
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-15T20:40:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "t1",
+    "t2",
+    "t3",
+    "s1",
+    "idx",
+    "sys",
+    "t4",
+    "t5",
+    "ideasOld",
+    "t6",
+    "learn",
+    "t7",
+    "t8",
+    "t9",
+    "t10",
+    "l2why",
+    "l2sys",
+    "tipOnce"
+  ],
+  "notes": {
+    "ideasOld": {
+      "kind": "title1",
+      "maxW": 1830,
+      "text": "ideas · old practice (before NARSA courses)",
+      "w": 240,
+      "x": -2765,
+      "y": 2600
+    },
+    "idx": {
+      "text": "Screen index\nS00 Brand & UI kit\nS01 Splash\nS02 Onboarding\nS02b How fuel works\nS03 Home · v3 (clean) ← current\nS03.1 Exam start (الامتحان tab)\nS04 Exam question\nS04b Practice variant: spot it first\nS05 Exam question · night variant\nS06 Exam results\nS06b Exam results · failed\nS07 Answer review & explanation\nS08 User flow\nS11 Practice question\nS12 Out of fuel\nS13 Account\nS14 Sign in\nS17 My mistakes\nS18 Road signs library\nS19 Quit exam?\nS20 Time is up\nS21 Sign detail\nS22 Daily streak\nS23 Notifications permission\nS24 Learn home (التمارين)\nS25 Course map\nS26 Bite card\nS27 Quick check\nS28 Bite done\nS29 Daily review\nS30 Spot it (card type)\nS31 Match pairs (card type)\nS32 Lesson done\nS33 Review done\nS34 Saved cards\nS35 Streak rescue\nS36 Video card\nS37 My progress\nS38 Badges\nS39 Offline lessons\nS40 Reminder time\nS41 Search\nS42 Course complete\nS43 No internet\nS45 Video question\nS46 Exam mistakes\nS47 Exam history\nS48 Readiness\n\nIdeas board (not used): Practice topics, Lesson, Sub-topics, Practice finished, Home v1, Home v2 (fuel + points), Exam question v2 (new NARSA formats)\nS50–S59 Learning v2 (route map, 4-stage lesson, rule book, checkpoint) · S51 retired: its content is now the \"Lesson structure\" system rule\nS08b User flow · Learning v2",
+      "w": 340,
+      "x": 1540,
+      "y": 0
+    },
+    "l2sys": {
+      "text": "SYSTEM RULE · Lesson structure (was S51)\n\nApplies to every lesson in Learning v2, so no intro screen is needed:\n1. A lesson = 4 stages in this order: شوف (guess) → فهم (rule) → طبّق (do it) → علاش؟ (explain), then 1 question from an older lesson.\n2. Length: about 2 minutes, 30–45 s per stage.\n3. Mistakes are allowed in lessons and never cost fuel. Only practice questions use fuel.\n4. 'بدا الدرس' opens stage 1 directly. The lesson title and stage counter sit at the top of every stage.\n5. The step bar is the map of the lesson: done stages are tappable, future ones are greyed.\n6. The first lesson shows a one-time tip on stage 1 that explains the 4 stages (dismissed with 'فهمت', never shown again).\n7. Each understood rule goes to the rule book and comes back in review after 3 days, then 1 week.\n8. Every 4 lessons: a checkpoint of 10 exam-style questions, 8 to pass.",
+      "w": 460,
+      "x": 4720,
+      "y": 12547
+    },
+    "l2why": {
+      "fill": "green",
+      "text": "Learning v2 – the strategy\n\nEvery lesson follows the same 4 stages, so it never feels random:\n1. شوف – guess before learning (pretesting). A wrong guess is fine and nothing counts.\n2. فهم – one rule shown as a picture + one Darija line + audio (dual coding), plus a real-life example.\n3. طبّق – do it yourself on a top-down junction: tap the cars in the right order (like RAPT hazard training).\n4. علاش؟ – pick why the answer is right (elaborative interrogation).\nThen 1 question from an older lesson (interleaving + spacing).\n\nRoad theme ties it to the app: lessons are stations on a road, review is a fuel station, every 4 lessons a checkpoint mini exam that looks like the real exam.\nRules you understand are stamped into a rule book; each has a memory bar that fades and brings you back to review.\n\nEvery element has a job (v2.1):\n• Route map: tap any station → bottom card shows its state + one action (start, review, or why it's locked). Memory bar on done lessons.\n• Axis banner → switch axis.\n• Stage pills: done stages are tappable to go back.\n• Audio buttons play / stop the Darija voice.\n• Rule card: 'شوف شكون يدوز' replays the junction step by step.\n• Order exercise: hint labels who is on each car's right; reset; next only when correct.\n• Lesson done: tap the rule to see it again, +3% opens readiness, reminder switch turns the spaced review on/off.\n• Rule book: filter chips (all, axis, fading); fading rules open review, others open the rule.",
+      "w": 460,
+      "x": 4240,
+      "y": 12547
+    },
+    "learn": {
+      "fill": "green",
+      "text": "How the learning system works\n\n• 55 NARSA lessons cut into 2-minute 'طراف' (bites) of 3–5 swipe cards.\n• One big idea per card: picture + one Darija line + audio.\n• Every bite has 1–2 quick true/false checks (testing effect). No fuel used.\n• 1 bite a day keeps the streak – easy to keep, extra bites are a bonus.\n• Daily review: 5 flashcards from older lessons, chosen just before you forget them (spaced repetition).\n• Course order follows NARSA's 6 axes; nothing is locked.\n• Card types mix so it never feels the same: info card, tap-the-photo, true/false, match pairs.\n• Last bite of a lesson → recap + 5 real exam questions.\n• Evening: if no bite yet, a 1-minute 'rescue' bite saves the streak.",
+      "w": 420,
+      "x": 2820,
+      "y": 7511
+    },
+    "s1": {
+      "fill": "teal",
+      "text": "Permiya – logo and colors applied to every screen. Double-click any text to edit it; tap Play on a screen to click through the prototype.",
+      "w": 320,
+      "x": 1180,
+      "y": 0
+    },
+    "sys": {
+      "fill": "green",
+      "text": "Home v2 – fuel, points & the quiet online push\n\nFUEL (health, 5 bars): each wrong answer = −1. Empty tank = practice stops. Refills +1 every 30 min online; offline it refills only once you reconnect (server clock).\n\nPOINTS: earned per correct answer. Online = x2 points. Offline answers still count, but their points wait in a 'pending' pocket and only land when the app syncs.\n\nONLINE-ONLY REWARDS: daily chest (+20 points, +1 fuel), city league ranking, live duels with friends, streak freeze.\n\nOFFLINE (silent fallback): the last downloaded question pack + lessons keep working on a bus or in the mountains. No 'offline mode' switch is ever shown – only the small green dot on the logo turns grey.",
+      "w": 420,
+      "x": 4700,
+      "y": 1244
+    },
+    "t1": {
+      "kind": "title1",
+      "maxW": 1100,
+      "text": "Brand",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "t10": {
+      "kind": "title1",
+      "maxW": 4600,
+      "text": "Learning v2 · طريق التعلم (new learning strategy)",
+      "w": 240,
+      "x": 0,
+      "y": 12247
+    },
+    "t2": {
+      "kind": "title1",
+      "maxW": 4620,
+      "text": "App screens (tap Play to click through)",
+      "w": 240,
+      "x": 0,
+      "y": 944
+    },
+    "t3": {
+      "kind": "title1",
+      "maxW": 2856,
+      "text": "User flow",
+      "w": 240,
+      "x": 0,
+      "y": 2188
+    },
+    "t4": {
+      "kind": "title1",
+      "maxW": 2740,
+      "text": "Practice & account",
+      "w": 240,
+      "x": 0,
+      "y": 4723
+    },
+    "t5": {
+      "kind": "title1",
+      "maxW": 2270,
+      "text": "Exam moments & extras",
+      "w": 240,
+      "x": 0,
+      "y": 5967
+    },
+    "t6": {
+      "kind": "title1",
+      "maxW": 2740,
+      "text": "Learning system · NARSA courses",
+      "w": 240,
+      "x": 0,
+      "y": 7211
+    },
+    "t7": {
+      "kind": "title1",
+      "maxW": 2740,
+      "text": "Learning system · more card types & moments",
+      "w": 240,
+      "x": 0,
+      "y": 8455
+    },
+    "t8": {
+      "kind": "title1",
+      "maxW": 3700,
+      "text": "Learning system · progress, offline & settings",
+      "w": 240,
+      "x": 0,
+      "y": 9699
+    },
+    "t9": {
+      "kind": "title1",
+      "maxW": 2740,
+      "text": "Exam · more screens",
+      "w": 240,
+      "x": 0,
+      "y": 10943
+    },
+    "tipOnce": {
+      "text": "One-time tip (S52): \"كل درس فيه 4 مراحل… فهمت\" shows only once, to a new user on their very first lesson. After \"فهمت\" it never appears again, on any lesson.",
+      "w": 390,
+      "x": 470,
+      "y": 13411
+    }
+  },
+  "order": [
+    "Artboard-2mnt.dc.html",
+    "Main.dc.html",
+    "Splash.dc.html",
+    "Onboarding.dc.html",
+    "FuelIntro.dc.html",
+    "HomeV2.dc.html",
+    "HomeV3.dc.html",
+    "ExamStart.dc.html",
+    "Question.dc.html",
+    "QuestionNight.dc.html",
+    "Feedback.dc.html",
+    "Results.dc.html",
+    "Flow.dc.html",
+    "Home-w250.dc.html",
+    "QuestionV2-uihm.dc.html",
+    "Topics.dc.html",
+    "Lesson.dc.html",
+    "PracticeQuestion.dc.html",
+    "OutOfFuel.dc.html",
+    "Account.dc.html",
+    "SignIn.dc.html",
+    "SubTopics.dc.html",
+    "PracticeDone.dc.html",
+    "MyMistakes.dc.html",
+    "Signs.dc.html",
+    "Onboarding-iozn.dc.html",
+    "QuitExam.dc.html",
+    "TimeUp.dc.html",
+    "SignDetail.dc.html",
+    "Streak.dc.html",
+    "Notifications.dc.html",
+    "LearnHome.dc.html",
+    "CourseMap.dc.html",
+    "BiteCard.dc.html",
+    "QuickCheck.dc.html",
+    "BiteDone.dc.html",
+    "DailyReview.dc.html",
+    "SpotIt.dc.html",
+    "MatchPairs.dc.html",
+    "LessonDone.dc.html",
+    "ReviewDone.dc.html",
+    "SavedCards.dc.html",
+    "StreakRescue.dc.html",
+    "VideoBite.dc.html",
+    "Progress.dc.html",
+    "Badges.dc.html",
+    "Downloads.dc.html",
+    "ReminderTime.dc.html",
+    "Search.dc.html",
+    "CourseDone.dc.html",
+    "NoInternet.dc.html",
+    "VideoQuestion.dc.html",
+    "ResultsFail.dc.html",
+    "ExamMistakes.dc.html",
+    "ExamHistory.dc.html",
+    "Readiness.dc.html",
+    "L2Route.dc.html",
+    "L2Intro.dc.html",
+    "L2Predict.dc.html",
+    "L2Rule.dc.html",
+    "L2Order.dc.html",
+    "L2Why.dc.html",
+    "L2Mixed.dc.html",
+    "L2Done.dc.html",
+    "L2RuleBook.dc.html",
+    "L2Checkpoint.dc.html",
+    "FlowL2.dc.html"
+  ],
+  "pages": [],
+  "title": "Driving theory app – design workspace"
+}

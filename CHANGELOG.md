@@ -11,3 +11,9 @@ First version under git. It includes everything designed so far:
 - User flows: S08 main flow and S08b learning v2 flow.
 
 Earlier changes before this point exist only in the canvas history, not in git.
+
+## v1.1 – 2026-12-17
+- Learning v2: every element on S50–S59 is interactive (route stations with action card, stage pills, audio, replay on S53, hint on S54, reminder switch on S57, rule book filters).
+- S51 lesson intro retired; its content is now the "Lesson structure" system rule. "بدا الدرس" opens S52 directly; one-time tip on S52 for new users only.
+- S08b learning flow updated; edits on S02b FuelIntro and S03 Home.
+- Added CLAUDE.md (Claude Code instructions) and save-version.sh.

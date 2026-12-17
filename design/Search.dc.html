@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Search</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+</helmet>
+<div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
+  <div style="padding:20px 20px 10px;display:flex;align-items:center;gap:10px">
+    <a href="LearnHome.dc.html" aria-label="رجوع" style="width:40px;height:40px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+    <label style="flex:1;height:48px;border-radius:14px;background:#fff;border:2px solid #03473F;display:flex;align-items:center;gap:8px;padding:0 12px;box-sizing:border-box">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+      <input aria-label="قلّب" value="{{q}}" onInput="{{onQ}}" placeholder="قلّب على درس، إشارة…" style="flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:16px;font-family:inherit;color:#171716">
+      <sc-if value="{{hasQ}}" hint-placeholder-val="{{ true }}"><button onClick="{{clear}}" aria-label="مسح" style="width:26px;height:26px;border-radius:50%;border:0;background:#E6E5DD;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></sc-if>
+    </label>
+  </div>
+  <div style="padding:2px 20px 12px;display:flex;gap:8px">
+    <sc-for list="{{filters}}" as="f" hint-placeholder-count="4"><button onClick="{{f.pick}}" style="{{f.style}}">{{f.label}}</button></sc-for>
+  </div>
+  <div style="flex:1;padding:0 20px 16px;display:flex;flex-direction:column;gap:10px;overflow:hidden">
+    <sc-if value="{{empty}}" hint-placeholder-val="{{ false }}">
+      <div style="font-size:14px;font-weight:600;color:#4F5652">بحث شائع</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <sc-for list="{{popular}}" as="p" hint-placeholder-count="4"><button onClick="{{p.pick}}" style="height:38px;padding:0 14px;border-radius:19px;border:0;background:#fff;font-family:inherit;font-size:14px;color:#171716;display:flex;align-items:center;gap:6px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9AA09C" stroke-width="2.4" stroke-linecap="round"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4"></path></svg>{{p.label}}</button></sc-for>
+      </div>
+    </sc-if>
+    <sc-for list="{{groups}}" as="g" hint-placeholder-count="3">
+      <div style="font-size:14px;font-weight:600;color:#4F5652;margin-top:4px">{{g.title}} · {{g.count}}</div>
+      <div style="background:#fff;border-radius:18px;display:flex;flex-direction:column">
+        <sc-for list="{{g.items}}" as="r" hint-placeholder-count="2">
+          <a href="{{r.href}}" style="display:flex;align-items:center;gap:12px;padding:11px 14px;text-decoration:none;color:#171716">
+            <span style="width:48px;height:48px;border-radius:12px;background:#EAF3EE;display:flex;align-items:center;justify-content:center;flex:none">
+              <sc-if value="{{r.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{r.img}}" alt="" style="width:38px;height:38px;object-fit:contain"></sc-if>
+              <sc-if value="{{r.noImg}}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#03473F"><path d="M8 5v14l11-7z"></path></svg></sc-if>
+            </span>
+            <span style="flex:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:15px;font-weight:600">{{r.title}}</span><span style="font-size:12px;color:#4F5652">{{r.sub}}</span></span>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9AA09C" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"></path></svg>
+          </a>
+        </sc-for>
+      </div>
+    </sc-for>
+    <sc-if value="{{none}}" hint-placeholder-val="{{ false }}">
+      <div style="margin-top:30px;text-align:center;font-size:15px;color:#4F5652">ما لقينا والو، جرّب كلمة أخرى</div>
+    </sc-if>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const DATA = [
+  ['l','الدروس','قواعد الأسبقية','قواعد السير · 4 طراف','BiteCard.dc.html',''],
+  ['l','الدروس','الأسبقية فالمدارات','قواعد السير · 3 طراف','BiteCard.dc.html',''],
+  ['s','الإشارات','قف','إشارة الأسبقية','SignDetail.dc.html','/_blob/a2e2765a6839e993cfcba573a759509d'],
+  ['s','الإشارات','أعط الأسبقية','إشارة الأسبقية','SignDetail.dc.html','/_blob/3fa5d19270b4472c8e3c24a4e18425ca'],
+  ['c','البطاقات','مركبات الأولوية','بطاقة · قواعد الأسبقية','BiteCard.dc.html','/_blob/5f0905176fae101990a5e8db60333a86'] ];
+const KW = { 'قواعد الأسبقية': 'أسبقية', 'الأسبقية فالمدارات': 'أسبقية المدار مدارات', 'قف': 'أسبقية وقوف', 'أعط الأسبقية': 'أسبقية', 'مركبات الأولوية': 'أسبقية إسعاف إطفاء' };
+const FL = [ ['all','الكل'], ['l','الدروس'], ['s','الإشارات'], ['c','البطاقات'] ];
+const POP = ['السرعة','قف','المدار','الطريق السيار'];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { q: 'أسبقية', f: 'all' }; }
+  renderVals() {
+    const s = this.state, q = s.q.trim();
+    const hits = q ? DATA.filter(d => (s.f === 'all' || s.f === d[0]) && (d[2].includes(q) || (KW[d[2]] || '').includes(q) || d[3].includes(q))) : [];
+    const groups = ['l','s','c'].map(k => { const it = hits.filter(d => d[0] === k); return it.length ? { title: it[0][1], count: it.length,
+      items: it.map(d => ({ title: d[2], sub: d[3], href: d[4], img: d[5], hasImg: !!d[5], noImg: !d[5] })) } : null; }).filter(Boolean);
+    return { q: s.q, hasQ: !!s.q, onQ: e => this.setState({ q: e.target.value }), clear: () => this.setState({ q: '' }),
+      filters: FL.map(([k, label]) => ({ label, pick: () => this.setState({ f: k }),
+        style: 'height:34px;padding:0 14px;border-radius:17px;border:0;font-family:inherit;font-size:13px;' + (s.f === k ? 'background:#03473F;color:#fff' : 'background:#fff;color:#171716') })),
+      empty: !q, popular: POP.map(label => ({ label, pick: () => this.setState({ q: label }) })),
+      groups, none: !!q && hits.length === 0 };
+  }
+}
+</script>
+</body>
+</html>

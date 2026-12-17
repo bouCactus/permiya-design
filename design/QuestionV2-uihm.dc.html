@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Exam question v2</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+</style>
+</helmet>
+<div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
+  <div style="padding:20px 20px 10px;display:flex;align-items:center;gap:12px">
+    <a href="QuitExam.dc.html" aria-label="خروج" style="width:40px;height:40px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+    <div style="flex:1;display:flex;flex-direction:column;gap:6px">
+      <div style="display:flex;justify-content:space-between;font-size:13px;color:#4F5652"><span>سؤال {{qn}} من 40</span><span><br></span></div>
+      <div style="height:6px;border-radius:3px;background:#E1DFD6"><div style="{{qbar}}"></div></div>
+    </div>
+    <div style="height: 40px; padding: 0 10px; border-radius: 12px; background: #171716; color: #CAED4F; display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; width: 33px; text-align: center">0:24</div>
+  </div>
+
+  <div style="position:relative;width:390px;height:250px;overflow:hidden;background:#222">
+    <img src="{{photo}}" alt="Road scene for the question" style="width:390px;height:250px;object-fit:cover;display:block">
+    
+    <sc-if value="{{isVideo}}" hint-placeholder-val="{{ false }}">
+      <div style="position:absolute;inset:0;background:rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center">
+        <div style="width:68px;height:68px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="#03473F"><path d="M8 5v14l11-7z"></path></svg></div>
+      </div>
+      <div style="position:absolute;left:12px;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;color:#fff;font-size:12px">
+        <span style="background:#171716;border-radius:7px;padding:3px 7px;display:flex;align-items:center;gap:4px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="#CAED4F"><rect x="2" y="6" width="14" height="12" rx="2"></rect><path d="M16 10l6-3v10l-6-3z"></path></svg>فيديو</span>
+        <div style="flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.35)"><div style="width:40%;height:4px;border-radius:2px;background:#CAED4F"></div></div>
+        <span style="direction:ltr">0:04 / 0:10</span>
+      </div>
+    </sc-if>
+  </div>
+
+  <div style="flex:1;padding:14px 20px 22px;display:flex;flex-direction:column;gap:10px">
+    <div style="display:flex;align-items:flex-start;gap:10px">
+      <p style="margin:0;flex:1;font-size:18px;font-weight:500;line-height:1.5">{{question}}</p>
+      <button aria-label="سمع السؤال" style="width:44px;height:44px;flex:none;border-radius:14px;border:0;background:#EAF3EE;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"></path><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"></path></svg></button>
+    </div>
+    <div style="display:flex;align-items:center;gap:6px;font-size:13px;color:#03473F;font-weight:600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6M12 7.5v.5"></path></svg>{{hint}}</div>
+    <sc-for list="{{groups}}" as="g" hint-placeholder-count="1">
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <sc-if value="{{g.title}}" hint-placeholder-val="{{ false }}">
+          <div style="font-size:14px;font-weight:600;color:#33403A">{{g.title}}</div>
+        </sc-if>
+        <sc-for list="{{g.options}}" as="o" hint-placeholder-count="3">
+          <button onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.badge}}">{{o.n}}</span><span style="flex:1;text-align:right">{{o.label}}</span></button>
+        </sc-for>
+      </div>
+    </sc-for>
+    <sc-if value="{{notLast}}" hint-placeholder-val="{{ true }}">
+      <button onClick="{{next}}" style="{{confirmStyle}}">تأكيد الجواب</button>
+    </sc-if>
+    <sc-if value="{{isLast}}" hint-placeholder-val="{{ false }}">
+      <a href="Results.dc.html" style="{{confirmStyle}}">سالي الامتحان</a>
+    </sc-if>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"format":{"editor":"enum","options":["1/2","1/2 1/2","../3","../4","video"],"default":"../3"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { sel: {}, q: 38 }; }
+  renderVals() {
+    const ORDER = ['../3', '1/2', '1/2 1/2', '../4', 'video'];
+    const f0 = this.props.format ?? '../3';
+    const f = ORDER[(Math.max(0, ORDER.indexOf(f0)) + this.state.q - 38) % ORDER.length];
+    const P = {
+      '1/2': { photo: '/_blob/9369b3612676efcf2b995e81f64ea6a4', axis: 'قواعد السير', label: '½', q: 'شنو غادي ندير فهاد الملتقى؟', hint: 'اختار جواب واحد', groups: [{ title: '', multi: false, opts: ['نعطي حق الأسبقية', 'ندوز'] }] },
+      '1/2 1/2': { photo: '/_blob/cebe3a9383195095d56838ad7977e6f5', axis: 'المخالفات', label: '½ ½', q: 'إلى كانت المركبة ديالي فايتة خمس سنين فسياقتها بلا محضر المراقبة التقنية الدورية:', hint: 'جواب واحد فكل جزء', groups: [{ title: 'أ · كتعرضني لمخالفة من الدرجة الأولى', multi: false, opts: ['نعم', 'لا'] }, { title: 'ب · كيتم إيداع المركبة فالمحجز', multi: false, opts: ['نعم', 'لا'], start: 3 }] },
+      '../3': { photo: '/_blob/e6bae0b6592a6882d27a88c6f8e5ff10', axis: 'الطريق', label: '…/3', q: 'فهاد المدار:', hint: 'كاين جواب واحد صحيح أو جوج', groups: [{ title: '', multi: true, opts: ['نعطي حق الأسبقية للي جاي من ليمن', 'نعطي حق الأسبقية للي جاي من ليسر', 'ندوز بلا ما نعطي حق الأسبقية'] }] },
+      '../4': { photo: '/_blob/5d8b20c37fbb19cdf811130ba1ea2ca5', axis: 'السائق', label: '…/4', q: 'فهاد الوضعية:', hint: 'كاين جواب واحد، جوج ولا تلاتة صحاح', groups: [{ title: '', multi: true, opts: ['كنخفف السرعة', 'كنراقب السيارة الرمادية', 'كنستعمل المنبه الصوتي', 'كنكمل بنفس السرعة'] }] },
+      'video': { photo: '/_blob/9369b3612676efcf2b995e81f64ea6a4', axis: 'قواعد السير', label: '½', q: 'تفرج فالفيديو: واش السائق دار الصواب؟', hint: 'سؤال فيديو · اختار جواب واحد', groups: [{ title: '', multi: false, opts: ['نعم', 'لا'] }] }
+    };
+    const d = P[f] || P['../3'];
+    const sel = this.state.sel;
+    let any = false;
+    const groups = d.groups.map((g, gi) => ({
+      title: g.title || '',
+      options: g.opts.map((label, i) => {
+        const n = String((g.start || 1) + i), key = f + '|' + gi + '|' + n, on = !!sel[key];
+        if (on) any = true;
+        return { n, label,
+          check: on ? '✓' : '',
+          pick: () => {
+            const next = { ...sel };
+            if (!g.multi) g.opts.forEach((_, j) => { delete next[f + '|' + gi + '|' + String((g.start || 1) + j)]; });
+            if (on && g.multi) delete next[key]; else next[key] = true;
+            this.setState({ sel: next });
+          },
+          style: 'min-height:52px;border-radius:14px;display:flex;align-items:center;gap:12px;padding:8px 14px;font-size:16px;' + (on ? 'background:#EAF3EE;border:2px solid #03473F;color:#171716' : 'background:#fff;border:1.5px solid #E1DFD6;color:#171716'),
+          badge: 'width:30px;height:30px;flex:none;border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:600;' + (on ? 'background:#03473F;color:#fff' : 'background:#F0EFE8;color:#171716'),
+          mark: 'width:22px;height:22px;flex:none;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;' + (g.multi ? 'border-radius:6px;' : 'border-radius:50%;') + (on ? 'background:#03473F;border:2px solid #03473F' : 'background:#fff;border:2px solid #C9CDC6') };
+      })
+    }));
+    return {
+      photo: d.photo, axis: d.axis, formatLabel: d.label, question: d.q, hint: d.hint,
+      isVideo: f === 'video', groups,
+      qn: this.state.q, notLast: this.state.q < 40, isLast: this.state.q >= 40,
+      qbar: 'width:' + Math.round(this.state.q / 40 * 100) + '%;height:6px;border-radius:3px;background:#03473F',
+      next: () => { if (any) this.setState({ q: this.state.q + 1, sel: {} }); },
+      confirmStyle: 'border:0;width:100%;font-family:inherit;cursor:pointer;margin-top:auto;height:56px;border-radius:18px;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none;' + (any ? 'background:#03473F;color:#fff' : 'background:#DCDCD3;color:#4F5652')
+    };
+  }
+}
+</script>
+</body>
+</html>

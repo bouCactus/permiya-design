@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Quick check</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+</helmet>
+<div dir="rtl" style="position:relative;width:390px;height:844px;overflow:hidden;font-family:'Readex Pro',sans-serif;color:#171716;background:#F5F4EE;display:flex;flex-direction:column">
+  <div style="padding:16px 16px 0;display:flex;gap:4px"><span style="flex:1;height:4px;border-radius:2px;background:#03473F"></span><span style="flex:1;height:4px;border-radius:2px;background:#03473F"></span><span style="flex:1;height:4px;border-radius:2px;background:#03473F"></span><span style="flex:1;height:4px;border-radius:2px;background:#DCDCD3"></span><span style="flex:1;height:4px;border-radius:2px;background:#DCDCD3"></span></div>
+  <div style="padding:14px 20px 0;display:flex;align-items:center;justify-content:space-between">
+    <span style="font-size:13px;font-weight:600;color:#03473F;background:#EAF3EE;border-radius:9px;padding:6px 10px">سؤال سريع · بلا بنزين</span>
+    <span style="font-size:13px;color:#4F5652">بطاقة 3 من 5</span>
+  </div>
+  <div style="flex:1;padding:18px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px">
+    <div style="{{cardStyle}}">
+      <img src="/_blob/3fa5d19270b4472c8e3c24a4e18425ca" alt="علامة أعط الأسبقية" style="width:150px;height:150px;object-fit:contain">
+      <div style="font-size:22px;font-weight:600;line-height:1.5;text-align:center">هاد العلامة كتعني خاصك توقف ديما</div>
+      <sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+        <div style="{{fbStyle}}">{{fb}}</div>
+      </sc-if>
+    </div>
+    <div style="font-size:14px;color:#4F5652">صح ولا غلط؟</div>
+  </div>
+  <div style="padding:0 20px 32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
+    <button onClick="{{pickFalse}}" style="height:68px;border-radius:20px;border:0;background:#FBE4DF;color:#B8321F;font-size:20px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B8321F" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>غلط</button>
+    <button onClick="{{pickTrue}}" style="height:68px;border-radius:20px;border:0;background:#EAF3EE;color:#03473F;font-size:20px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>صح</button>
+  </div>
+  <sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+    <a href="BiteDone.dc.html" style="position:absolute;left:20px;right:20px;bottom:32px;height:68px;border-radius:20px;background:#03473F;color:#fff;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none">كمّل</a>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { a: null }; }
+  renderVals() {
+    const a = this.state.a, right = a === 'f';
+    return {
+      answered: a !== null,
+      pickTrue: () => this.setState({ a: 't' }), pickFalse: () => this.setState({ a: 'f' }),
+      fb: right ? 'برافو! كتعطي الأسبقية، والوقوف غير إلى كان شي حد جاي.' : 'لا، هادي ماشي «قف»: كتعطي الأسبقية، والوقوف غير إلى كان شي حد جاي.',
+      fbStyle: 'font-size:14px;line-height:1.6;text-align:center;border-radius:12px;padding:10px 12px;' + (right ? 'background:#EAF3EE;color:#03473F' : 'background:#FBE4DF;color:#7A1E10'),
+      cardStyle: 'width:100%;box-sizing:border-box;background:#fff;border-radius:28px;padding:28px 22px;display:flex;flex-direction:column;align-items:center;gap:16px;box-shadow:0 10px 30px rgba(3,71,63,.12);' + (a ? (right ? 'border:3px solid #2FB36B' : 'border:3px solid #B8321F') : 'border:3px solid transparent')
+    };
+  }
+}
+</script>
+</body>
+</html>

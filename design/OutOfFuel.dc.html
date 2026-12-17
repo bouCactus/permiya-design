@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Out of fuel</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+</helmet>
+<div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
+  <div style="padding:20px 20px 0;display:flex"><a href="HomeV3.dc.html" aria-label="رجوع" style="width:40px;height:40px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a></div>
+  <div style="flex:1;padding:12px 24px 28px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center">
+    <svg role="img" aria-label="خزان البنزين خاوي" width="170" height="170" viewBox="0 0 170 170" style="margin-top:10px"><circle cx="85" cy="85" r="80" fill="#EAF3EE"></circle><rect x="45" y="35" width="58" height="96" rx="12" fill="#03473F"></rect><rect x="55" y="47" width="38" height="24" rx="5" fill="#0A5A4F"></rect><path d="M60 63 L74 53" stroke="#E04B3A" stroke-width="4" stroke-linecap="round"></path><circle cx="74" cy="65" r="4" fill="#CAED4F"></circle><path d="M103 58h10a8 8 0 0 1 8 8v34a6 6 0 0 0 12 0V62l-12-12" fill="none" stroke="#03473F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path><g><rect x="55" y="82" width="7" height="34" rx="3" fill="#0A5A4F"></rect><rect x="66" y="82" width="7" height="34" rx="3" fill="#0A5A4F"></rect><rect x="77" y="82" width="7" height="34" rx="3" fill="#0A5A4F"></rect><rect x="88" y="82" width="7" height="34" rx="3" fill="#0A5A4F"></rect></g></svg>
+    <h1 style="margin:0;font-size:26px;font-weight:600">تسالا ليك البنزين</h1>
+    <div style="display:flex;align-items:center;gap:8px;background:#fff;border-radius:14px;padding:10px 16px;font-size:16px;font-weight:600">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l3 2M9 2h6"></path></svg>+1 فـ <span style="direction:ltr;unicode-bidi:isolate">24:10</span>
+    </div>
+    <sc-if value="{{online}}" hint-placeholder-val="{{ true }}">
+      <div style="width:100%;background:#EAF3EE;color:#03473F;border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px;text-align:right">
+        <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" style="flex:none"><circle cx="18" cy="18" r="16" fill="#03473F"></circle><path d="M18 9v9l6 4" fill="none" stroke="#CAED4F" stroke-width="3" stroke-linecap="round"></path></svg>
+        <div style="flex:1"><div style="font-size:16px;font-weight:600">كيتعمّر بوحدو</div><div style="font-size:13px;color:#33403A">خلي التطبيق متصل وتسنّى شوية</div></div>
+      </div>
+    </sc-if>
+    <sc-if value="{{offline}}" hint-placeholder-val="{{ false }}">
+    <div style="width:100%;background:#03473F;color:#fff;border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px;text-align:right">
+      <svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#CAED4F" stroke-width="2.4" stroke-linecap="round" style="flex:none"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"></path><circle cx="12" cy="19.5" r="1.4" fill="#CAED4F"></circle></svg>
+      <div style="flex:1"><div style="font-size:16px;font-weight:600">كون متصل</div><div style="font-size:13px;color:#BFD8CE">البنزين كيتعمّر غير ملي تكون متصل</div></div>
+    </div>
+    </sc-if>
+    <div style="width:100%;background:#fff;border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px;text-align:right">
+      <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" style="flex:none"><rect x="2" y="2" width="32" height="32" rx="9" fill="#CAED4F"></rect><path d="M14 11v14l11-7z" fill="#03473F"></path></svg>
+      <div style="flex:1"><div style="font-size:16px;font-weight:600">الدروس بلا بنزين</div><div style="font-size:13px;color:#4F5652">قرا وتفرّج حتى يتعمّر</div></div>
+    </div>
+    <a href="LearnHome.dc.html" style="margin-top:auto;width:100%;height:56px;border-radius:18px;background:#03473F;color:#fff;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none">راجع الدروس</a>
+    <a href="HomeV3.dc.html" style="font-size:15px;color:#4F5652;text-decoration:none;padding:4px">رجع للرئيسية</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"online":{"editor":"boolean","default":true},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { const on = this.props.online ?? true; return { online: on, offline: !on }; }
+}
+</script>
+</body>
+</html>

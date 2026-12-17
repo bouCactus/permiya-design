@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Badges</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+</helmet>
+<div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
+  <div style="padding:20px 20px 10px;display:flex;align-items:center;gap:12px">
+    <a href="Account.dc.html" aria-label="رجوع" style="width:40px;height:40px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+    <div style="flex:1"><div style="font-size:20px;font-weight:600">الشارات</div><div style="font-size:13px;color:#4F5652">5 من 12</div></div>
+  </div>
+  <div style="padding:0 20px 10px"><div style="height:8px;border-radius:4px;background:#E1DFD6"><div style="width:42%;height:8px;border-radius:4px;background:#03473F"></div></div></div>
+  <div style="flex:1;padding:6px 20px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-content:start;overflow:hidden">
+    <sc-for list="{{badges}}" as="b" hint-placeholder-count="12">
+      <button onClick="{{b.pick}}" aria-label="{{b.name}}" style="{{b.cell}}">
+        <span style="position:relative;width:58px;height:62px;display:block">
+          <svg aria-hidden="true" width="58" height="62" viewBox="0 0 58 62"><path d="M29 2l25 10v19c0 16-11 26-25 29C15 57 4 47 4 31V12z" fill="{{b.outer}}"></path><path d="M29 10l18 7v14c0 11-8 19-18 21-10-2-18-10-18-21V17z" fill="{{b.inner}}"></path><path d="{{b.glyph}}" fill="none" stroke="{{b.ink}}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          <sc-if value="{{b.locked}}" hint-placeholder-val="{{ false }}">
+            <span style="position:absolute;left:-4px;bottom:-2px;width:22px;height:22px;border-radius:50%;background:#fff;border:1.5px solid #C9CDC6;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="#6E7470"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="#6E7470" stroke-width="2.6"></path></svg></span>
+          </sc-if>
+        </span>
+        <span style="font-size:12px;font-weight:600;line-height:1.3;text-align:center">{{b.name}}</span>
+        <span style="font-size:11px;color:#4F5652;line-height:1.3;text-align:center">{{b.sub}}</span>
+      </button>
+    </sc-for>
+  </div>
+  <div style="padding:10px 20px 28px">
+    <div style="{{detailStyle}}">
+      <div style="font-size:12px;color:{{detailMuted}}">{{detailState}}</div>
+      <div style="font-size:18px;font-weight:600">{{detailName}}</div>
+      <div style="font-size:14px;line-height:1.6">{{detailHow}}</div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const G = {
+  bite: 'M22 36l5 5 10-12',
+  fire: 'M29 20c2 5 7 7 7 13a7 7 0 0 1-14 0c0-3 2-5 3-6 1 2 2 3 3 3 0-4 0-7 1-10z',
+  book: 'M19 24h9v16h-9zM30 24h9v16h-9z',
+  cards: 'M21 26h16v14H21zM24 22h16',
+  trophy: 'M22 22h14v6a7 7 0 0 1-14 0zM29 35v5M24 41h10',
+  star: 'M29 21l3 6 6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1z',
+  road: 'M25 42l3-20M33 42l-3-20',
+  light: 'M25 21h8v20h-8zM29 26v.5M29 31v.5M29 36v.5',
+  car: 'M20 34h18v-4l-3-6H23l-3 6zM23 37v1M35 37v1',
+  moon: 'M34 23a9 9 0 1 0 2 12 7 7 0 0 1-2-12z',
+  bolt: 'M31 20l-8 12h6l-2 10 8-13h-6z',
+  shield: 'M29 22l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9v-6z'
+};
+const B = [
+  ['أول طرف', 'bite', true, 'ربحتيها', 'كمّل أول طرف ديال دقيقتين.'],
+  ['7 أيام متتابعة', 'fire', true, 'ربحتيها', 'دير طرف واحد كل نهار لمدة 7 أيام.'],
+  ['كمّلتي المبادئ', 'book', true, 'ربحتيها', 'كمّل الدروس الستة ديال المبادئ الأولية.'],
+  ['10 مراجعات', 'cards', true, 'ربحتيها', 'دير المراجعة السريعة 10 ديال المرات.'],
+  ['امتحان ناجح', 'trophy', true, 'ربحتيها', 'جيب 32 من 40 ولا كثر فامتحان تجريبي.'],
+  ['30 يوم', 'fire', false, '7 من 30', 'حافظ على السلسلة 30 يوم بلا ما تطيح.'],
+  ['ملك الطريق', 'light', false, 'كمّل قواعد السير', 'كمّل الدروس 16 ديال قواعد السير.'],
+  ['امتحان كامل', 'star', false, '40 من 40', 'جاوب صحيح على 40 سؤال فامتحان وحد.'],
+  ['خبير الطريق', 'road', false, '5 من 16', 'كمّل جميع الدروس ديال الطريق.'],
+  ['ميكانيسيان', 'car', false, '1 من 6', 'كمّل الدروس ديال المركبة.'],
+  ['السياقة بالليل', 'moon', false, '0 من 10', 'جاوب صحيح على 10 أسئلة ديال الليل.'],
+  ['سريع', 'bolt', false, '3 من 10', 'كمّل 10 طراف فأقل من دقيقتين.']
+];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { sel: 1 }; }
+  renderVals() {
+    const sel = this.state.sel, cur = B[sel];
+    const badges = B.map((b, i) => {
+      const on = b[2], picked = i === sel;
+      return { name: b[0], sub: b[3], locked: !on, glyph: G[b[1]],
+        outer: on ? '#03473F' : '#D9D8D0', inner: on ? '#CAED4F' : '#ECEBE4', ink: on ? '#03473F' : '#A3A79F',
+        pick: () => this.setState({ sel: i }),
+        cell: 'box-sizing:border-box;border-radius:18px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:4px;font-family:inherit;color:#171716;cursor:pointer;min-height:118px;' + (picked ? 'background:#fff;border:2px solid #03473F' : 'background:#fff;border:2px solid transparent') + (on ? '' : ';opacity:.85') };
+    });
+    const on = cur[2];
+    return { badges, detailName: cur[0], detailHow: cur[4], detailState: on ? 'ربحتيها' : 'مازال · ' + cur[3],
+      detailMuted: on ? '#CAED4F' : '#4F5652',
+      detailStyle: 'border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;' + (on ? 'background:#03473F;color:#fff' : 'background:#fff;color:#171716;border:1.5px dashed #C9CDC6') };
+  }
+}
+</script>
+</body>
+</html>

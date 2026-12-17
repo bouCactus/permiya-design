@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Exam results</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+</style>
+</helmet>
+<div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
+  <div style="background:#03473F;color:#fff;padding:28px 20px 26px;border-radius:0 0 28px 28px;display:flex;flex-direction:column;align-items:center;gap:10px">
+    <div style="position:relative;width:150px;height:150px">
+      <svg role="img" aria-label="35 من 40" width="150" height="150" viewBox="0 0 150 150"><circle cx="75" cy="75" r="64" fill="none" stroke="#0A5A4F" stroke-width="14"></circle><circle cx="75" cy="75" r="64" fill="none" stroke="#CAED4F" stroke-width="14" stroke-linecap="round" stroke-dasharray="352 402" transform="rotate(-90 75 75)"></circle></svg>
+      <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font-size:44px;font-weight:700;line-height:1">35</div><div style="font-size:14px;color:#C9DCD2">من 40</div></div>
+    </div>
+    <div style="background:#CAED4F;color:#171716;font-size:16px;font-weight:600;padding:8px 16px;border-radius:12px">ناجح، برافو!</div>
+  </div>
+  <div style="flex:1;padding:18px 20px 24px;display:flex;flex-direction:column;gap:14px">
+    <div style="flex:1;background:#fff;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:14px">
+      
+      <div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px">
+        <sc-for list="{{cells}}" as="c" hint-placeholder-count="40">
+          <a href="Feedback.dc.html" aria-label="{{c.label}}" style="{{c.style}}">{{c.n}}</a>
+        </sc-for>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;margin-top:auto">
+      <a href="HomeV3.dc.html" style="height:56px;padding:0 18px;border-radius:18px;border:1.5px solid #E1DFD6;background:#fff;font-size:16px;font-weight:600;display:flex;align-items:center;text-decoration:none">الرئيسية</a>
+      <a href="ExamStart.dc.html" style="flex:1;height:56px;border-radius:18px;background:#03473F;color:#fff;font-size:17px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none">امتحان جديد</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const wrong = [3, 12, 19, 27, 33];
+    const cells = Array.from({ length: 40 }, (_, i) => {
+      const n = i + 1, bad = wrong.includes(n);
+      return { n, label: 'شوف الجواب ديال السؤال ' + n, style: 'text-decoration:none;aspect-ratio:1 / 1;border-radius:14px;font-size:20px;font-weight:600;display:flex;align-items:center;justify-content:center;' + (bad ? 'background:#B8321F;color:#fff' : 'background:#EAF3EE;color:#03473F') };
+    });
+    return { cells };
+  }
+}
+</script>
+</body>
+</html>

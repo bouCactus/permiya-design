@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Reminder time</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+</helmet>
+<div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
+  <div style="padding:20px 20px 8px;display:flex;align-items:center;gap:12px">
+    <a href="Account.dc.html" aria-label="رجوع" style="width:40px;height:40px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+    <div style="flex:1;font-size:20px;font-weight:600">وقت التذكير</div>
+  </div>
+  <div style="flex:1;padding:8px 20px 12px;display:flex;flex-direction:column;gap:12px;overflow:hidden">
+    <div style="background:#03473F;color:#fff;border-radius:24px;padding:18px 16px;display:flex;align-items:center;justify-content:space-between">
+      <button onClick="{{plus}}" aria-label="زيد نص ساعة" style="width:52px;height:52px;border-radius:50%;border:0;background:#0A5A4F;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#CAED4F" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></button>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+        <span dir="ltr" style="unicode-bidi:isolate;font-size:56px;font-weight:700;letter-spacing:1px;line-height:1">{{time}}</span>
+        <span style="font-size:13px;color:#BFD8CE">كل نهار</span>
+      </div>
+      <button onClick="{{minus}}" aria-label="نقص نص ساعة" style="width:52px;height:52px;border-radius:50%;border:0;background:#0A5A4F;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#CAED4F" stroke-width="3" stroke-linecap="round"><path d="M5 12h14"></path></svg></button>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px">
+      <sc-for list="{{chips}}" as="c" hint-placeholder-count="4">
+        <button onClick="{{c.pick}}" style="{{c.style}}"><span style="font-size:13px;font-weight:600">{{c.label}}</span><span dir="ltr" style="unicode-bidi:isolate;font-size:12px">{{c.t}}</span></button>
+      </sc-for>
+    </div>
+    <div style="background:#fff;border-radius:18px;display:flex;flex-direction:column">
+      <sc-for list="{{toggles}}" as="t" hint-placeholder-count="3">
+        <button onClick="{{t.flip}}" role="switch" aria-checked="{{t.on}}" style="border:0;background:transparent;display:flex;align-items:center;gap:12px;padding:13px 14px;text-align:right;font-family:inherit;color:#171716">
+          <span style="flex:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:15px;font-weight:500">{{t.label}}</span><span style="font-size:12px;color:#4F5652">{{t.sub}}</span></span>
+          <span style="{{t.track}}"><span style="{{t.knob}}"></span></span>
+        </button>
+      </sc-for>
+    </div>
+    <div style="font-size:13px;color:#4F5652;margin-top:2px">هكا غادي يبان ليك التنبيه</div>
+    <div style="background:#fff;border-radius:18px;padding:12px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 6px 18px rgba(3,71,63,.08)">
+      <img src="/_blob/50dfa2e3fcc09df6e99f64dd25fd7a6e" alt="" style="width:40px;height:40px;border-radius:10px;flex:none">
+      <div style="flex:1;min-width:0"><div style="display:flex;justify-content:space-between;font-size:13px;color:#4F5652"><span style="font-weight:600;color:#171716">Permiya</span><span dir="ltr" style="unicode-bidi:isolate">{{time}}</span></div><div style="font-size:14px;line-height:1.5">باقي ليك طرف واحد اليوم، دقيقتين وصافي</div></div>
+    </div>
+  </div>
+  <div style="padding:0 20px 28px"><a href="Account.dc.html" style="height:58px;border-radius:18px;background:#03473F;color:#fff;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none">حفظ</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const CH = [ ['الصباح', 480], ['الغدا', 780], ['العشية', 1080], ['الليل', 1230] ];
+const TG = [ ['s','تذكير السلسلة فالليل','ملي باقي ما درتي حتى طرف'], ['f','ملي البنزين يتعمّر','باش ترجع تتمرّن'], ['r','المراجعة اليومية','5 بطاقات قبل ما تنساهم'] ];
+const fmt = m => String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { m: 1230, s: true, f: true, r: false }; }
+  renderVals() {
+    const s = this.state;
+    return {
+      time: fmt(s.m),
+      plus: () => this.setState({ m: (s.m + 30) % 1440 }),
+      minus: () => this.setState({ m: (s.m + 1410) % 1440 }),
+      chips: CH.map(([label, m]) => ({ label, t: fmt(m), pick: () => this.setState({ m }),
+        style: 'height:58px;border-radius:14px;font-family:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;' + (s.m === m ? 'border:2px solid #03473F;background:#EAF3EE;color:#03473F' : 'border:2px solid transparent;background:#fff;color:#171716') })),
+      toggles: TG.map(([k, label, sub]) => ({ label, sub, on: String(!!s[k]), flip: () => this.setState({ [k]: !s[k] }),
+        track: 'flex:none;width:48px;height:28px;border-radius:14px;position:relative;background:' + (s[k] ? '#03473F' : '#D6D5CD'),
+        knob: 'position:absolute;top:3px;width:22px;height:22px;border-radius:50%;background:' + (s[k] ? '#CAED4F' : '#fff') + ';' + (s[k] ? 'left:3px' : 'right:3px') }))
+    };
+  }
+}
+</script>
+</body>
+</html>

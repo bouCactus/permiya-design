@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Practice question</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+</helmet>
+<div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
+  <div style="padding:20px 20px 12px;display:flex;align-items:center;gap:12px">
+    <a href="LearnHome.dc.html" aria-label="رجوع" style="width:40px;height:40px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+    <div style="flex:1;display:flex;flex-direction:column;gap:6px">
+      <div style="font-size:13px;color:#4F5652">تمرين · 4 من 10</div>
+      <div style="height:6px;border-radius:3px;background:#E1DFD6"><div style="width:40%;height:6px;border-radius:3px;background:#03473F"></div></div>
+    </div>
+    <a href="OutOfFuel.dc.html" aria-label="البنزين" style="height:38px;padding:0 10px;border-radius:12px;background:#171716;display:flex;align-items:center;gap:6px;text-decoration:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><rect x="3" y="3" width="12" height="18" rx="2.5" fill="#CAED4F"></rect><rect x="5.5" y="6" width="7" height="5" rx="1" fill="#171716"></rect><path d="M15 8h2.5a2 2 0 0 1 2 2v7a1.5 1.5 0 0 0 3 0V9l-3-3" fill="none" stroke="#CAED4F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span style="display:flex;gap:2px"><sc-for list="{{bars}}" as="b" hint-placeholder-count="5"><span style="{{b.style}}"></span></sc-for></span></a>
+  </div>
+  <div style="position:relative;width:390px;height:250px;overflow:hidden;background:#222">
+    <img src="/_blob/9369b3612676efcf2b995e81f64ea6a4" alt="Junction from the driver's seat, a white car on the right" style="width:390px;height:250px;object-fit:cover;object-position:80% 50%;display:block">
+  </div>
+  <div style="flex:1;padding:16px 20px 22px;display:flex;flex-direction:column;gap:10px">
+    <p style="margin:0;font-size:19px;font-weight:500;line-height:1.5">شنو غادي ندير فهاد الملتقى؟</p>
+    <sc-for list="{{opts}}" as="o" hint-placeholder-count="2">
+      <button onClick="{{o.pick}}" style="{{o.style}}"><span style="{{o.badge}}">{{o.n}}</span><span style="flex:1;text-align:right">{{o.label}}</span><span style="font-size:12px;font-weight:600">{{o.tag}}</span></button>
+    </sc-for>
+    <sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+      <div style="background:#fff;border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:6px">
+        <div style="font-size:14px;font-weight:600;color:#03473F">علاش؟</div>
+        <p style="margin:0;font-size:14px;line-height:1.7;color:#33403A">ما كاين حتى إشارة، إذن الأولوية لليمين: الطوموبيل البيضاء جاية من اليمين.</p>
+      </div>
+    </sc-if>
+    <sc-if value="{{lost}}" hint-placeholder-val="{{ false }}">
+      <div style="font-size:13px;font-weight:600;color:#7A1E10;display:flex;align-items:center;gap:6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><rect x="3" y="3" width="12" height="18" rx="2.5" fill="#B8321F"></rect></svg>−1 بنزين</div>
+    </sc-if>
+    <a href="BiteDone.dc.html" style="{{nextStyle}}">{{nextLabel}}</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { pick: null }; }
+  renderVals() {
+    const p = this.state.pick, correct = '1';
+    const opts = [{ n: '1', label: 'نعطي حق الأسبقية' }, { n: '2', label: 'ندوز' }];
+    const fuel = p && p !== correct ? 3 : 4;
+    return {
+      answered: !!p, lost: !!p && p !== correct,
+      bars: [0,1,2,3,4].map(i => ({ style: 'width:5px;height:16px;border-radius:2px;background:' + (i < fuel ? '#CAED4F' : '#3A3F3C') })),
+      opts: opts.map(o => {
+        const isC = o.n === correct, mine = p === o.n;
+        let st = 'background:#fff;border:1.5px solid #E1DFD6;color:#171716', bd = 'background:#F0EFE8;color:#171716', tag = '';
+        if (p && isC) { st = 'background:#CAED4F;border:1.5px solid #CAED4F;color:#171716'; bd = 'background:#171716;color:#CAED4F'; tag = 'صحيح'; }
+        else if (mine) { st = 'background:#FBE4DF;border:1.5px solid #B8321F;color:#7A1E10'; bd = 'background:#B8321F;color:#fff'; tag = 'الجواب ديالك'; }
+        return { ...o, tag,
+          pick: () => { if (!p) this.setState({ pick: o.n }); },
+          style: 'min-height:54px;border-radius:14px;display:flex;align-items:center;gap:12px;padding:8px 14px;font-size:16px;' + st,
+          badge: 'width:30px;height:30px;flex:none;border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:600;' + bd };
+      }),
+      nextLabel: p ? 'السؤال التالي' : 'اختار جواب',
+      nextStyle: 'margin-top:auto;height:56px;border-radius:18px;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none;' + (p ? 'background:#03473F;color:#fff' : 'background:#DCDCD3;color:#4F5652;pointer-events:none')
+    };
+  }
+}
+</script>
+</body>
+</html>

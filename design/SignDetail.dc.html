@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Sign detail</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#171716}a:hover{color:#03473F}
+button{font-family:inherit;cursor:pointer}
+input{font-family:inherit}
+</style>
+</helmet>
+<div dir="rtl" style="width:390px;height:844px;box-sizing:border-box;background:#F5F4EE;font-family:'Readex Pro',sans-serif;color:#171716;display:flex;flex-direction:column">
+  <div style="padding:20px 20px 0;display:flex;align-items:center;justify-content:space-between"><a href="Signs.dc.html" aria-label="رجوع" style="width:40px;height:40px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#171716" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a><span style="font-size:13px;font-weight:600;background:#FBE4DF;color:#7A1E10;border-radius:10px;padding:6px 12px">إشارات الخطر</span></div>
+  <div style="flex:1;padding:18px 20px 24px;display:flex;flex-direction:column;gap:14px">
+    <div style="background:#fff;border-radius:24px;padding:28px;display:flex;flex-direction:column;align-items:center;gap:14px">
+      <svg role="img" aria-label="إشارة منعرج خطير لليسار" width="150" height="150" viewBox="0 0 64 64"><path d="M32 6 L59 54 H5 Z" fill="#fff" stroke="#C8261C" stroke-width="5" stroke-linejoin="round"></path><path d="M36 46 V34 Q36 28 29 28 H25" fill="none" stroke="#171716" stroke-width="4"></path><path d="M27 23 L22 28 L27 33" fill="none" stroke="#171716" stroke-width="4"></path></svg>
+      <h1 style="margin:0;font-size:24px;font-weight:600">منعرج خطير لليسار</h1>
+      <button aria-label="سمع الشرح" style="height:40px;padding:0 14px;border:0;border-radius:12px;background:#EAF3EE;color:#03473F;font-size:14px;font-weight:600;display:flex;align-items:center;gap:6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#03473F" stroke-width="2.2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"></path><path d="M16 9a4 4 0 0 1 0 6"></path></svg>سمع بالدارجة</button>
+    </div>
+    <div style="background:#fff;border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+      <div style="font-size:14px;font-weight:600;color:#03473F">شنو كتعني</div>
+      <p style="margin:0;font-size:15px;line-height:1.7;color:#33403A">[شرح الإشارة من بنك الأسئلة]</p>
+    </div>
+    <div style="background:#fff;border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px">
+      <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#CAED4F"></rect><path d="M11 13h14M11 18h14M11 23h9" stroke="#03473F" stroke-width="2.5" stroke-linecap="round"></path></svg>
+      <span style="flex:1;font-size:15px;font-weight:500">كاينة فـ 6 أسئلة</span>
+      <span style="font-size:13px;color:#4F5652">غلطتي فـ 2</span>
+    </div>
+    <a href="PracticeQuestion.dc.html" style="margin-top:auto;height:58px;border-radius:18px;background:#03473F;color:#fff;font-size:18px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none">تمرّن على هاد الإشارة</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
